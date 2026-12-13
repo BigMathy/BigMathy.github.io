@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "albums": [
     {
       "en": "First Pictures",
@@ -36,6 +36,10 @@
     {
       "en": "Space & Magic",
       "de": "Weltall & Magie"
+    },
+    {
+      "en": "Cozy Home",
+      "de": "Gemütliches Zuhause"
     }
   ],
   "pictures": [
@@ -9949,6 +9953,861 @@
         ]
       ],
       "reserve": 2
+    },
+    {
+      "id": "tea-cup",
+      "name": {
+        "en": "Tea Cup",
+        "de": "Teetasse"
+      },
+      "album": 9,
+      "target": [
+        ".p..p..",
+        "..p..p.",
+        "bbbbb..",
+        "bbbbbbb",
+        "bbbbb.b",
+        "bbbbbbb",
+        ".bbb..."
+      ],
+      "start": [
+        ".b..r..",
+        "..r..r.",
+        "bbbbb..",
+        "b..b.bb",
+        "b...b.b",
+        "b...bbb",
+        ".b.b..."
+      ],
+      "solution": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          4,
+          4
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          5,
+          4
+        ],
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          3,
+          4,
+          4
+        ]
+      ],
+      "reserve": 3
+    },
+    {
+      "id": "cookie",
+      "name": {
+        "en": "Cookie",
+        "de": "Keks"
+      },
+      "album": 9,
+      "target": [
+        ".ooooo.",
+        "oonoooo",
+        "ooooono",
+        "onooooo",
+        "ooooooo",
+        "oooonoo",
+        ".ooooo."
+      ],
+      "start": [
+        ".yy.yo.",
+        "y.g..oy",
+        ".....by",
+        "og....y",
+        "y.....y",
+        "oy..nyy",
+        ".y...y."
+      ],
+      "solution": [
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          5,
+          1
+        ],
+        [
+          2,
+          5,
+          2
+        ],
+        [
+          3,
+          1,
+          1
+        ]
+      ],
+      "reserve": 3
+    },
+    {
+      "id": "sleepy-cat",
+      "name": {
+        "en": "Sleepy Cat",
+        "de": "Schlafende Katze"
+      },
+      "album": 9,
+      "target": [
+        ".o...o...",
+        ".ooooo...",
+        ".onono...",
+        ".ooooooo.",
+        "ooooooooo",
+        "oooooooo.",
+        ".ooooooo.",
+        "ppppppppp",
+        "ppppppppp"
+      ],
+      "start": [
+        ".y...y...",
+        ".yyyyy...",
+        ".yoyry...",
+        ".yyy.yyy.",
+        "yyyyyyyyy",
+        "yyyyyyyy.",
+        ".yyyyyyy.",
+        "rr.rr..rr",
+        "rr.r.r.rr"
+      ],
+      "solution": [
+        [
+          2,
+          2,
+          4
+        ],
+        [
+          2,
+          4,
+          2
+        ],
+        [
+          2,
+          4,
+          4
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          7,
+          2,
+          1
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          8,
+          4,
+          1
+        ],
+        [
+          7,
+          0,
+          4
+        ]
+      ],
+      "reserve": 2
+    },
+    {
+      "id": "candle-2",
+      "name": {
+        "en": "Candle",
+        "de": "Kerze"
+      },
+      "album": 9,
+      "target": [
+        "....y....",
+        "...yoy...",
+        "...yoy...",
+        "....y....",
+        "...rrr...",
+        "...rrr...",
+        "...rrr...",
+        "..nnnnn..",
+        ".nnnnnnn."
+      ],
+      "start": [
+        "....y....",
+        "...yry...",
+        "...y.y...",
+        "....y....",
+        "...r.r...",
+        "...r.r...",
+        "...rrr...",
+        "..b..bb..",
+        ".b.b.b.b."
+      ],
+      "solution": [
+        [
+          7,
+          3,
+          4
+        ],
+        [
+          8,
+          2,
+          4
+        ],
+        [
+          7,
+          2,
+          1
+        ],
+        [
+          8,
+          6,
+          4
+        ],
+        [
+          8,
+          6,
+          1
+        ],
+        [
+          7,
+          2,
+          2
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          2,
+          4,
+          1
+        ],
+        [
+          1,
+          4,
+          2
+        ]
+      ],
+      "reserve": 2
+    },
+    {
+      "id": "book-stack",
+      "name": {
+        "en": "Book Stack",
+        "de": "Bücherstapel"
+      },
+      "album": 9,
+      "target": [
+        ".........",
+        "..bbbbb..",
+        "..byyyb..",
+        ".rrrrrrr.",
+        ".ryyyyyr.",
+        ".rrrrrrr.",
+        "ggggggggg",
+        "gyyyyyyyg",
+        "ggggggggg"
+      ],
+      "start": [
+        ".........",
+        "..bbbbb..",
+        "..b...b..",
+        ".rrrrrrr.",
+        ".r.....r.",
+        ".rrrrrrr.",
+        "bbbbb.bbb",
+        "b....y..b",
+        ".bbbb.bb."
+      ],
+      "solution": [
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          4,
+          2,
+          2
+        ],
+        [
+          6,
+          5,
+          4
+        ],
+        [
+          7,
+          1,
+          2
+        ],
+        [
+          7,
+          6,
+          2
+        ],
+        [
+          8,
+          0,
+          4
+        ],
+        [
+          8,
+          5,
+          4
+        ],
+        [
+          8,
+          8,
+          4
+        ],
+        [
+          6,
+          0,
+          2
+        ]
+      ],
+      "reserve": 2
+    },
+    {
+      "id": "teapot",
+      "name": {
+        "en": "Teapot",
+        "de": "Teekanne"
+      },
+      "album": 9,
+      "target": [
+        ".....nn.....",
+        "....bbbb....",
+        "..bbbbbbbb..",
+        ".bbbbbbbbbb.",
+        "bbbyybbyybbb",
+        "bbbbbbbbbb.b",
+        "bbbbbbbbbb.b",
+        ".bbbbbbbbbbb",
+        ".bbbbbbbbbb.",
+        "..bbbbbbbb..",
+        "...nnnnnn...",
+        "............"
+      ],
+      "start": [
+        ".....yy.....",
+        "....b.bb....",
+        "..bb.b..bb..",
+        ".b.bb....bb.",
+        "b.byy..yybbb",
+        ".b......bb.b",
+        "b.......bb.b",
+        ".b......bbbb",
+        ".bbbb..bbbb.",
+        "..bbbbbbbb..",
+        "...gyygyg...",
+        "............"
+      ],
+      "solution": [
+        [
+          0,
+          5,
+          1
+        ],
+        [
+          0,
+          5,
+          4
+        ],
+        [
+          1,
+          5,
+          4
+        ],
+        [
+          2,
+          4,
+          4
+        ],
+        [
+          2,
+          6,
+          4
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          4,
+          1,
+          4
+        ],
+        [
+          5,
+          0,
+          4
+        ],
+        [
+          10,
+          4,
+          4
+        ],
+        [
+          10,
+          7,
+          4
+        ],
+        [
+          10,
+          3,
+          1
+        ]
+      ],
+      "reserve": 2
+    },
+    {
+      "id": "floor-lamp",
+      "name": {
+        "en": "Floor Lamp",
+        "de": "Stehlampe"
+      },
+      "album": 9,
+      "target": [
+        "....oooo....",
+        "...oooooo...",
+        "..oooooooo..",
+        ".oooooooooo.",
+        "....y..y....",
+        "...y.nn.y...",
+        ".....nn.....",
+        ".....nn.....",
+        ".....nn.....",
+        ".....nn.....",
+        "...nnnnnn...",
+        "..nnnnnnnn.."
+      ],
+      "start": [
+        "....yyyy....",
+        "...ry.yyy...",
+        "..rroo.y.y..",
+        ".yrr.rroyrr.",
+        "....y..y....",
+        "...y.yy.y...",
+        ".....yy.....",
+        ".....yy.....",
+        ".....yy.....",
+        ".....yy.....",
+        "...yy..yy...",
+        "..yy....yy.."
+      ],
+      "solution": [
+        [
+          10,
+          5,
+          2
+        ],
+        [
+          5,
+          5,
+          1
+        ],
+        [
+          5,
+          5,
+          4
+        ],
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          2,
+          8,
+          2
+        ],
+        [
+          0,
+          4,
+          1
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          1,
+          3,
+          2
+        ],
+        [
+          3,
+          9,
+          2
+        ],
+        [
+          2,
+          6,
+          1
+        ],
+        [
+          2,
+          6,
+          2
+        ],
+        [
+          3,
+          1,
+          1
+        ]
+      ],
+      "reserve": 2
+    },
+    {
+      "id": "armchair",
+      "name": {
+        "en": "Armchair",
+        "de": "Sessel"
+      },
+      "album": 9,
+      "target": [
+        "...pppppp...",
+        "..pppppppp..",
+        "..pppppppp..",
+        "..pppppppp..",
+        "pp.pppppp.pp",
+        "pp.pppppp.pp",
+        "pprrrrrrrrpp",
+        "pppppppppppp",
+        "pppppppppppp",
+        "pp........pp",
+        "nn........nn",
+        "............"
+      ],
+      "start": [
+        "...bb..bb...",
+        "..bb.....b..",
+        "..b......b..",
+        "..bb....bp..",
+        "bb.bb..bb.bb",
+        ".b.bbpbbb.bb",
+        "bbr..r..rrbb",
+        "bbbbbbbbbb.b",
+        "bbbbbbbbbb.b",
+        "bb........bb",
+        "yy........yr",
+        "............"
+      ],
+      "solution": [
+        [
+          0,
+          5,
+          4
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          7,
+          10,
+          4
+        ],
+        [
+          5,
+          0,
+          4
+        ],
+        [
+          4,
+          0,
+          1
+        ],
+        [
+          6,
+          3,
+          1
+        ],
+        [
+          6,
+          6,
+          1
+        ],
+        [
+          10,
+          0,
+          1
+        ],
+        [
+          10,
+          0,
+          4
+        ],
+        [
+          10,
+          10,
+          1
+        ],
+        [
+          10,
+          11,
+          2
+        ],
+        [
+          10,
+          10,
+          4
+        ]
+      ],
+      "reserve": 2
+    },
+    {
+      "id": "rainy-window",
+      "name": {
+        "en": "Rainy Window",
+        "de": "Regenfenster"
+      },
+      "album": 9,
+      "target": [
+        "rrnnnnnnnnnnrr",
+        "rrnbbbbnbbbnrr",
+        "rrnb.bbnbb.nrr",
+        "rrnbbb.nb.bnrr",
+        "rrn.bbbnbbbnrr",
+        "rrnbb.bn.bbnrr",
+        "rrnbbbbnbbbnrr",
+        "rrnnnnnnnnnnrr",
+        "rrnbb.bnbb.nrr",
+        "rrnb.bbnbbbnrr",
+        "rrnbbb.n.bbnrr",
+        "rrnbbbbnbb.nrr",
+        "rrnnnnnnnnnnrr",
+        "nnnnnnnnnnnnnn"
+      ],
+      "start": [
+        "..rr.r.rpppp..",
+        "..rbbbbrbbbp..",
+        "..pb.bbpbb.p..",
+        "..pbbb.pb.bp..",
+        "..p.bbbpbbbp..",
+        "..pbb.br.bbr..",
+        "..pbbbbrbbbr..",
+        "..prrrrrrrrr..",
+        "..pbb.brbb.r..",
+        "..pb.bb.bbbr..",
+        "..rbbb.r.bbr..",
+        "..rbbbbrbb.r..",
+        "..rrrrrrrrbb..",
+        "prrrrrrrrrbbbb"
+      ],
+      "solution": [
+        [
+          9,
+          7,
+          1
+        ],
+        [
+          5,
+          7,
+          4
+        ],
+        [
+          12,
+          10,
+          1
+        ],
+        [
+          0,
+          8,
+          2
+        ],
+        [
+          0,
+          12,
+          1
+        ],
+        [
+          0,
+          4,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          6,
+          1
+        ],
+        [
+          0,
+          6,
+          2
+        ],
+        [
+          0,
+          2,
+          4
+        ]
+      ],
+      "reserve": 1
+    },
+    {
+      "id": "teddy-bear",
+      "name": {
+        "en": "Teddy Bear",
+        "de": "Teddybär"
+      },
+      "album": 9,
+      "target": [
+        ".nnn......nnn.",
+        "nnonn....nnonn",
+        "nnnnnnnnnnnnnn",
+        ".nnnnnnnnnnnn.",
+        ".nnbnnnnnnbnn.",
+        ".nnnnnoonnnnn.",
+        ".nnnnopponnnn.",
+        "..nnnnoonnnn..",
+        "...nnnnnnnn...",
+        "..nnnrrrrnnn..",
+        ".nnnnnrrnnnnn.",
+        "nnnnnnnnnnnnnn",
+        "nnnoonnnnoonnn",
+        ".nnnn....nnnn."
+      ],
+      "start": [
+        ".bby......bbb.",
+        "bboyy....ybobb",
+        "byyyyyyyyyybbb",
+        ".yyyyyyyyyybb.",
+        ".yybyyyyyy.bb.",
+        ".yyyyyo.yybbb.",
+        ".yyyyoppoyybb.",
+        "..yyyyooyyyy..",
+        "...yyyyyyyy...",
+        "..byy...rygg..",
+        ".b.byy..gggpn.",
+        "b..bbyyyygpppn",
+        "gb.ooyyyyoopnn",
+        ".bbbg....yynn."
+      ],
+      "solution": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          10,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          10,
+          2,
+          4
+        ],
+        [
+          9,
+          2,
+          2
+        ],
+        [
+          9,
+          2,
+          1
+        ],
+        [
+          9,
+          5,
+          1
+        ],
+        [
+          10,
+          11,
+          2
+        ],
+        [
+          13,
+          9,
+          4
+        ],
+        [
+          13,
+          9,
+          1
+        ],
+        [
+          4,
+          10,
+          4
+        ],
+        [
+          5,
+          7,
+          1
+        ],
+        [
+          5,
+          7,
+          2
+        ]
+      ],
+      "reserve": 1
     }
   ],
   "albumWeeks": [
@@ -9960,6 +10819,19 @@
     0,
     0,
     1,
-    2
+    2,
+    0
+  ],
+  "albumDates": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "2026-12-19"
   ]
 }
