@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 6,
   "albums": [
     {
       "en": "First Pictures",
@@ -40,6 +40,10 @@
     {
       "en": "Cozy Home",
       "de": "Gemütliches Zuhause"
+    },
+    {
+      "en": "Test",
+      "de": "Test"
     }
   ],
   "pictures": [
@@ -10808,6 +10812,65 @@
         ]
       ],
       "reserve": 1
+    },
+    {
+      "id": "test-gift",
+      "name": {
+        "en": "Test Gift",
+        "de": "Test-Geschenk"
+      },
+      "album": 10,
+      "target": [
+        "..r.r..",
+        "...r...",
+        "yyyryyy",
+        "yyyryyy",
+        "rrrrrrr",
+        "yyyryyy",
+        "yyyryyy"
+      ],
+      "start": [
+        "..r.r..",
+        "...r...",
+        "yyyryyy",
+        ".yyr.y.",
+        "rrr.rrr",
+        "...r...",
+        "...r..."
+      ],
+      "solution": [
+        [
+          3,
+          0,
+          2
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          3,
+          6,
+          2
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          5,
+          0,
+          2
+        ],
+        [
+          5,
+          4,
+          2
+        ]
+      ],
+      "reserve": 3
     }
   ],
   "albumWeeks": [
@@ -10820,6 +10883,7 @@
     0,
     1,
     2,
+    0,
     0
   ],
   "albumDates": [
@@ -10832,6 +10896,7 @@
     "",
     "",
     "",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-13"
   ]
 }
