@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Color Drops – App Store</title>
 <meta name="robots" content="noindex">
-<meta http-equiv="refresh" content="0; url=https://apps.apple.com/us/app/color-drops-pixel-art-puzzle/id6833425448">
+<noscript><meta http-equiv="refresh" content="0; url=https://apps.apple.com/us/app/color-drops-pixel-art-puzzle/id6833425448"></noscript>
 <link rel="canonical" href="https://apps.apple.com/us/app/color-drops-pixel-art-puzzle/id6833425448">
 <meta property="og:title" content="Color Drops – Free on the App Store">
 <meta property="og:description" content="Mix colors. Paint pixel art. A cozy puzzle game for iPhone and iPad.">
@@ -17,14 +17,34 @@ img{width:96px;height:96px;border-radius:24px;box-shadow:0 10px 26px rgba(69,135
 a{display:inline-block;margin-top:18px;background:#2c263d;color:#fff;text-decoration:none;padding:13px 26px;border-radius:99px;font-weight:800}
 p{color:#6e6884}
 </style>
-<script>location.replace('https://apps.apple.com/us/app/color-drops-pixel-art-puzzle/id6833425448');</script>
+<script>
+// === Einstellungen ===
+// goat: Name des GoatCounter-Kontos (z. B. 'colordrops' fuer colordrops.goatcounter.com), leer = kein Klick-Zaehler
+// pt:   Provider Token aus dem App Store Connect Kampagnenlink-Generator, leer = keine Apple-Kampagnen
+const CFG={goat:'',pt:''};
+(function(){
+  let src='direct';
+  try{src=(new URLSearchParams(location.search).get('from')||'direct').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,30)||'direct';}catch(e){}
+  let url='https://apps.apple.com/us/app/color-drops-pixel-art-puzzle/id6833425448';
+  if(CFG.pt) url+='?pt='+encodeURIComponent(CFG.pt)+'&ct='+encodeURIComponent(src)+'&mt=8';
+  const go=()=>location.replace(url);
+  window.__appUrl=url;
+  if(!CFG.goat){go();return;}
+  try{
+    const c='https://'+CFG.goat+'.goatcounter.com/count?p='+encodeURIComponent('/app/'+src)+'&t='+encodeURIComponent('App-Link: '+src)+'&r='+encodeURIComponent(document.referrer||'')+'&rnd='+Math.random().toString(36).slice(2);
+    if(!(navigator.sendBeacon&&navigator.sendBeacon(c))){new Image().src=c;}
+  }catch(e){}
+  setTimeout(go,250);
+})();
+</script>
 </head>
 <body>
 <main>
   <img src="../img/icon.png" alt="Color Drops">
   <h1>Color Drops</h1>
   <p>Opening the App Store…</p>
-  <a href="https://apps.apple.com/us/app/color-drops-pixel-art-puzzle/id6833425448">Open in App Store</a>
+  <a id="go" href="https://apps.apple.com/us/app/color-drops-pixel-art-puzzle/id6833425448">Open in App Store</a>
+  <script>document.getElementById('go').href=window.__appUrl||document.getElementById('go').href;</script>
 </main>
 </body>
 </html>
