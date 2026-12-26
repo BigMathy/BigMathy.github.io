@@ -56,10 +56,16 @@ nav .sp{flex:1}
 .drop-ic{width:22px;height:28px;flex:none}
 
 /* Hero */
-.hero{padding:56px 0 40px;overflow:hidden}
+.hero{padding:56px 0 40px;overflow:hidden;position:relative}
+.hero>.wrap{position:relative;z-index:1}
+.field{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;
+  -webkit-mask-image:linear-gradient(180deg,#000 55%,transparent);mask-image:linear-gradient(180deg,#000 55%,transparent)}
 .hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
 .logo{font-size:clamp(54px,8vw,92px);font-weight:900;line-height:.95;letter-spacing:-.02em}
-.logo span{display:inline-block;-webkit-text-stroke:0;text-shadow:0 4px 0 rgba(44,38,61,.12)}
+.logo span{display:inline-block;text-shadow:0 4px 0 rgba(44,38,61,.12);animation:land .7s cubic-bezier(.3,1.5,.5,1) both;animation-delay:calc(var(--i)*55ms + 80ms);transform-origin:50% 100%}
+.logo span:hover{animation:wobble .6s ease}
+@keyframes land{0%{opacity:0;transform:translateY(-42px) scaleY(1.15)}55%{opacity:1;transform:translateY(0) scale(1.08,.88)}100%{transform:none}}
+@keyframes wobble{30%{transform:scale(1.12,.9) rotate(-4deg)}60%{transform:scale(.95,1.06) rotate(3deg)}}
 .tag{font-size:clamp(24px,3vw,32px);font-weight:900;margin:18px 0 0}
 .hero p.sub{color:var(--sub);font-size:19px;margin:14px 0 28px;max-width:480px}
 .meta{display:flex;gap:16px;flex-wrap:wrap;margin-top:18px;color:var(--sub);font-size:15px}
@@ -70,20 +76,25 @@ nav .sp{flex:1}
 .phone.c{left:50%;top:0;transform:translateX(-50%);z-index:3;width:290px}
 .phone.l{left:2%;top:70px;transform:rotate(-9deg) scale(.86);z-index:2;opacity:.98}
 .phone.r{right:2%;top:70px;transform:rotate(9deg) scale(.86);z-index:2;opacity:.98}
-.float{position:absolute;z-index:4;animation:bob 4s ease-in-out infinite}
+.float{position:absolute;z-index:4;animation:bob 5s ease-in-out infinite}
+.phone{animation:drift 7s ease-in-out infinite}
+.phone.l{--rot:-9deg;--sc:.86;animation-delay:-2s}.phone.r{--rot:9deg;--sc:.86;animation-delay:-4.5s}
+.phone.c{--tx:-50%}
+@keyframes drift{0%,100%{transform:translateX(var(--tx,0)) translateY(0) rotate(var(--rot,0)) scale(var(--sc,1))}50%{transform:translateX(var(--tx,0)) translateY(-10px) rotate(var(--rot,0)) scale(var(--sc,1))}}
 .float.d1{left:4%;top:8px}.float.d2{right:6%;top:-6px;animation-delay:-1.3s}.float.d3{right:0;bottom:60px;animation-delay:-2.4s}
 @keyframes bob{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-14px) rotate(4deg)}}
 
 /* Mix-Demo */
-.mix{background:var(--card);border-radius:36px;box-shadow:0 20px 50px rgba(60,40,100,.1);padding:40px 28px;margin-top:40px;display:grid;grid-template-columns:1fr auto 1fr;gap:26px;align-items:center}
-.picks{display:flex;gap:16px;justify-content:center}
+.mix{background:var(--card);border-radius:36px;box-shadow:inset 0 -6px 0 rgba(44,38,61,.06),0 0 0 1.5px rgba(44,38,61,.06);padding:40px 28px;margin-top:40px;display:grid;grid-template-columns:1fr auto 1fr;gap:26px;align-items:center}
+.picks{display:flex;gap:26px;justify-content:center}
 .pick{border:0;cursor:pointer;width:84px;height:84px;border-radius:50%;display:grid;place-items:center;font:inherit;font-weight:900;color:#fff;font-size:13px;
   box-shadow:inset 0 -6px 0 rgba(0,0,0,.14),0 6px 14px rgba(0,0,0,.08);transition:transform .15s;position:relative}
 .pick svg{width:30px;height:38px}
-.pick.on{transform:scale(1.12);box-shadow:inset 0 -6px 0 rgba(0,0,0,.14),0 0 0 6px #fff,0 0 0 10px currentColor}
-.pick-label{text-align:center;color:var(--sub);font-size:14px;margin-top:12px}
+.pick.on{transform:translateY(-4px);box-shadow:inset 0 -6px 0 rgba(0,0,0,.14),0 0 0 4px #fff,0 0 0 7px currentColor}
+.pick-label{text-align:center;color:var(--sub);font-size:14px;margin-top:20px}
 .eq{font-size:48px;font-weight:900;color:var(--sub)}
 .result{display:flex;flex-direction:column;align-items:center;gap:10px}
+.fly{position:fixed;z-index:30;width:34px;height:43px;pointer-events:none;left:0;top:0}
 .blob{width:130px;height:130px;border-radius:46% 54% 50% 50%/55% 50% 50% 45%;background:#edebe6;transition:background .35s, transform .35s;box-shadow:inset 0 -10px 0 rgba(0,0,0,.1)}
 .blob.pop{transform:scale(1.12) rotate(6deg)}
 .rname{font-weight:900;font-size:26px}
@@ -91,15 +102,15 @@ nav .sp{flex:1}
 
 /* Schritte */
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
-.step{background:var(--card);border-radius:var(--radius);padding:30px 26px;box-shadow:0 10px 30px rgba(60,40,100,.07)}
-.step .n{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;color:#fff;font-weight:900;font-size:22px;margin-bottom:16px}
+.step{background:var(--card);border-radius:var(--radius);padding:30px 26px;box-shadow:inset 0 -5px 0 rgba(44,38,61,.06),0 0 0 1.5px rgba(44,38,61,.06)}
+.step .n{box-shadow:inset 0 -4px 0 rgba(0,0,0,.14);width:46px;height:46px;border-radius:14px;display:grid;place-items:center;color:#fff;font-weight:900;font-size:22px;margin-bottom:16px}
 .step h3{font-size:24px;margin-bottom:8px}
 .step p{color:var(--sub);margin:0}
 
 /* Galerie */
 .albums{margin-top:44px;display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
 .album,.pics{min-width:0}
-.album{background:var(--card);border-radius:var(--radius);padding:20px 22px;box-shadow:0 10px 30px rgba(60,40,100,.07);display:flex;align-items:center;gap:22px}
+.album{background:var(--card);border-radius:var(--radius);padding:20px 22px;box-shadow:inset 0 -5px 0 rgba(44,38,61,.06),0 0 0 1.5px rgba(44,38,61,.06);display:flex;align-items:center;gap:22px}
 .album .info{min-width:190px}
 .album h3{font-size:21px}
 .album .cnt{color:var(--sub);font-size:14px}
@@ -112,18 +123,20 @@ nav .sp{flex:1}
 
 /* Ränge */
 .ranks{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:40px}
-.rank{border-radius:99px;padding:12px 22px;color:#fff;font-weight:900;font-size:18px;box-shadow:inset 0 -4px 0 rgba(0,0,0,.15);text-shadow:0 1px 0 rgba(0,0,0,.2)}
+.ranks.wait .rank{opacity:0;transform:translateY(14px) scale(.8)}
+.rank{transition:opacity .45s, transform .55s cubic-bezier(.3,1.6,.5,1);transition-delay:calc(var(--i)*110ms);border-radius:99px;padding:12px 22px;color:#fff;font-weight:900;font-size:18px;box-shadow:inset 0 -4px 0 rgba(0,0,0,.15);text-shadow:0 1px 0 rgba(0,0,0,.2)}
 .rank.m{font-size:22px;padding:14px 28px;box-shadow:0 0 0 4px #fff,0 0 30px rgba(166,89,242,.6)}
 
 /* Features */
 .feats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}
-.feat{background:var(--card);border-radius:24px;padding:24px 22px;box-shadow:0 10px 30px rgba(60,40,100,.07)}
-.feat .ic{font-size:30px;line-height:1;margin-bottom:12px}
+.feat{background:var(--card);border-radius:24px;padding:24px 22px;box-shadow:inset 0 -5px 0 rgba(44,38,61,.06),0 0 0 1.5px rgba(44,38,61,.06)}
+.feat canvas{width:56px;height:56px;display:block;margin-bottom:14px}
 .feat h3{font-size:19px;margin-bottom:6px}
 .feat p{color:var(--sub);font-size:16px;margin:0}
 
 /* Abschluss */
-.final{text-align:center;background:linear-gradient(135deg,#4587ff,#a169f5);color:#fff;border-radius:40px;padding:64px 26px;margin:0 22px;position:relative;overflow:hidden}
+.final{text-align:center;background:var(--ink);color:#fff;border-radius:40px;padding:72px 26px;margin:0 22px;position:relative;overflow:hidden;isolation:isolate}
+.final .field{z-index:-1;-webkit-mask-image:radial-gradient(ellipse at center,transparent 25%,#000 75%);mask-image:radial-gradient(ellipse at center,transparent 25%,#000 75%)}
 .final h2{color:#fff}
 .final p{opacity:.9;font-size:19px;margin:14px 0 30px}
 .final .btn{background:#fff;color:var(--ink)}
@@ -154,7 +167,8 @@ html[lang=de] [data-en]{display:none!important}
   nav .btn{display:none}
   .pick{width:72px;height:72px}
 }
-@media (prefers-reduced-motion:reduce){.float{animation:none}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){.float,.phone,.logo span{animation:none!important}.rank{transition:none}.ranks.wait .rank{opacity:1;transform:none}html{scroll-behavior:auto}}
+a:focus-visible,button:focus-visible{outline:3px solid var(--b);outline-offset:3px}
 </style>
 </head>
 <body>
@@ -175,9 +189,10 @@ html[lang=de] [data-en]{display:none!important}
 </nav>
 
 <header class="hero">
+  <canvas class="field" data-alpha=".2" aria-hidden="true"></canvas>
   <div class="wrap">
     <div>
-      <div class="logo" aria-label="Color Drops"><span style="color:var(--r)">C</span><span style="color:var(--o)">o</span><span style="color:var(--y)">l</span><span style="color:var(--g)">o</span><span style="color:var(--b)">r</span><br><span style="color:var(--p)">D</span><span style="color:var(--r)">r</span><span style="color:var(--o)">o</span><span style="color:var(--y)">p</span><span style="color:var(--g)">s</span></div>
+      <div class="logo" aria-label="Color Drops"><span aria-hidden="true" style="color:var(--r);--i:0">C</span><span aria-hidden="true" style="color:var(--o);--i:1">o</span><span aria-hidden="true" style="color:var(--y);--i:2">l</span><span aria-hidden="true" style="color:var(--g);--i:3">o</span><span aria-hidden="true" style="color:var(--b);--i:4">r</span><br><span aria-hidden="true" style="color:var(--p);--i:5">D</span><span aria-hidden="true" style="color:var(--r);--i:6">r</span><span aria-hidden="true" style="color:var(--o);--i:7">o</span><span aria-hidden="true" style="color:var(--y);--i:8">p</span><span aria-hidden="true" style="color:var(--g);--i:9">s</span></div>
       <div class="tag"><span data-en>Mix colors. Paint pictures.</span><span data-de>Farben mischen. Bilder malen.</span></div>
       <p class="sub">
         <span data-en>A cozy puzzle game: drop red, yellow and blue, watch the colors mix and spread, and paint pixel art with as few drops as possible.</span>
@@ -246,14 +261,14 @@ html[lang=de] [data-en]{display:none!important}
   <div class="wrap">
     <h2><span data-en>Can you become Master Painter?</span><span data-de>Wirst du Meistermaler?</span></h2>
     <p class="lead"><span data-en>Every finished picture brings you closer to the next painter rank.</span><span data-de>Jedes fertige Bild bringt dich dem nächsten Maler-Rang näher.</span></p>
-    <div class="ranks">
-      <div class="rank" style="background:#ff943d"><span data-en>Beginner</span><span data-de>Anfänger</span></div>
-      <div class="rank" style="background:#cc8033"><span data-en>Bronze</span><span data-de>Bronze</span></div>
-      <div class="rank" style="background:#9ea6b3"><span data-en>Silver</span><span data-de>Silber</span></div>
-      <div class="rank" style="background:#f2b81a"><span data-en>Gold</span><span data-de>Gold</span></div>
-      <div class="rank" style="background:#73bfcc"><span data-en>Platinum</span><span data-de>Platin</span></div>
-      <div class="rank" style="background:#5999ff"><span data-en>Diamond</span><span data-de>Diamant</span></div>
-      <div class="rank m" style="background:#a659f2">&#9813; <span data-en>Master Painter</span><span data-de>Meistermaler</span></div>
+    <div class="ranks wait">
+      <div class="rank" style="--i:0;background:#ff943d"><span data-en>Beginner</span><span data-de>Anfänger</span></div>
+      <div class="rank" style="--i:1;background:#cc8033"><span data-en>Bronze</span><span data-de>Bronze</span></div>
+      <div class="rank" style="--i:2;background:#9ea6b3"><span data-en>Silver</span><span data-de>Silber</span></div>
+      <div class="rank" style="--i:3;background:#f2b81a"><span data-en>Gold</span><span data-de>Gold</span></div>
+      <div class="rank" style="--i:4;background:#73bfcc"><span data-en>Platinum</span><span data-de>Platin</span></div>
+      <div class="rank" style="--i:5;background:#5999ff"><span data-en>Diamond</span><span data-de>Diamant</span></div>
+      <div class="rank m" style="--i:6;background:#a659f2">&#9813; <span data-en>Master Painter</span><span data-de>Meistermaler</span></div>
     </div>
   </div>
 </section>
@@ -262,16 +277,17 @@ html[lang=de] [data-en]{display:none!important}
   <div class="wrap">
     <h2><span data-en>Made for relaxing</span><span data-de>Gemacht zum Entspannen</span></h2>
     <div class="feats">
-      <div class="feat"><div class="ic">&#127912;</div><h3><span data-en>Daily puzzle</span><span data-de>Tägliches Puzzle</span></h3><p><span data-en>A fresh picture every day, plus daily gifts.</span><span data-de>Jeden Tag ein neues Bild und ein tägliches Geschenk.</span></p></div>
-      <div class="feat"><div class="ic">&#128444;&#65039;</div><h3><span data-en>Your gallery</span><span data-de>Deine Galerie</span></h3><p><span data-en>Collect every painting in bronze, silver and gold frames.</span><span data-de>Sammle jedes Bild in Bronze-, Silber- und Goldrahmen.</span></p></div>
-      <div class="feat"><div class="ic">&#128246;</div><h3><span data-en>Play offline</span><span data-de>Offline spielen</span></h3><p><span data-en>No account, no sign-up. Just open it and paint.</span><span data-de>Kein Konto, keine Anmeldung. Einfach öffnen und malen.</span></p></div>
-      <div class="feat"><div class="ic">&#127757;</div><h3><span data-en>English &amp; German</span><span data-de>Deutsch &amp; Englisch</span></h3><p><span data-en>Made with love in South Tyrol by an indie developer.</span><span data-de>Mit Liebe gemacht in Südtirol von einem Indie-Entwickler.</span></p></div>
+      <div class="feat"><canvas class="pxi" data-ic="sun" width="112" height="112" aria-hidden="true"></canvas><h3><span data-en>Daily puzzle</span><span data-de>Tägliches Puzzle</span></h3><p><span data-en>A fresh picture every day, plus daily gifts.</span><span data-de>Jeden Tag ein neues Bild und ein tägliches Geschenk.</span></p></div>
+      <div class="feat"><canvas class="pxi" data-ic="frame" width="112" height="112" aria-hidden="true"></canvas><h3><span data-en>Your gallery</span><span data-de>Deine Galerie</span></h3><p><span data-en>Collect every painting in bronze, silver and gold frames.</span><span data-de>Sammle jedes Bild in Bronze-, Silber- und Goldrahmen.</span></p></div>
+      <div class="feat"><canvas class="pxi" data-ic="plane" width="112" height="112" aria-hidden="true"></canvas><h3><span data-en>Play offline</span><span data-de>Offline spielen</span></h3><p><span data-en>No account, no sign-up. Just open it and paint.</span><span data-de>Kein Konto, keine Anmeldung. Einfach öffnen und malen.</span></p></div>
+      <div class="feat"><canvas class="pxi" data-ic="chat" width="112" height="112" aria-hidden="true"></canvas><h3><span data-en>English &amp; German</span><span data-de>Deutsch &amp; Englisch</span></h3><p><span data-en>Made with love in South Tyrol by an indie developer.</span><span data-de>Mit Liebe gemacht in Südtirol von einem Indie-Entwickler.</span></p></div>
     </div>
   </div>
 </section>
 
 <section style="padding-top:10px">
   <div class="final">
+    <canvas class="field" data-alpha=".55" aria-hidden="true"></canvas>
     <img class="ic" src="img/icon.png" alt="Color Drops app icon">
     <h2><span data-en>Ready to paint?</span><span data-de>Bereit zum Malen?</span></h2>
     <p><span data-en>Color Drops is free on the App Store.</span><span data-de>Color Drops ist kostenlos im App Store.</span></p>
@@ -308,7 +324,6 @@ function upd(){const m=mixed();const blob=document.getElementById('blob');blob.s
   document.getElementById('rname').textContent=m?NAMES[m][LANG()==='de'?1:0]:'?';document.getElementById('rname').style.color=m?COL[m]:'var(--sub)';
   blob.classList.remove('pop');void blob.offsetWidth;if(m)blob.classList.add('pop');
   document.querySelectorAll('.pick').forEach(p=>p.classList.toggle('on',sel.has(p.dataset.c)));}
-document.querySelectorAll('.pick').forEach(p=>p.onclick=()=>{const c=p.dataset.c;sel.has(c)?sel.delete(c):sel.add(c);upd();});
 sel.add('r');sel.add('y');upd();
 window.addEventListener('langchange',upd);
 
@@ -337,6 +352,70 @@ function renderAlbums(){
 }
 fetch('Bilder.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{CAT=d;renderAlbums();}).catch(()=>{document.getElementById('albums').style.display='none';});
 window.addEventListener('langchange',renderAlbums);
+// ---- Weiche Animationen ----
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Pixelfeld: Tropfen fallen, fluten verbundene Felder und mischen sich wie im Spiel
+const BIT={1:'#ff5e66',2:'#ffc938',4:'#4587ff',3:'#ff943d',5:'#a169f5',6:'#38c787',7:'#8c614d'};
+function pixelField(cv){
+  const ctx=cv.getContext('2d'),A=+cv.dataset.alpha||.2,dark=cv.closest('.final');
+  let W,H,C=38,cols,rows,cell,reg,fill,birth,dpr,quiet=null;
+  function setup(){dpr=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;
+    const qt=cv.parentNode.querySelector('.wrap>div:first-child');if(qt&&!dark&&innerWidth>900){const a=qt.getBoundingClientRect(),c=cv.getBoundingClientRect();quiet=[a.left-c.left-30,a.top-c.top-20,a.right-c.left+30,a.bottom-c.top+20];}else quiet=null;
+    cols=Math.ceil(W/C)+1;rows=Math.ceil(H/C)+1;const n=cols*rows;cell=new Uint8Array(n);fill=new Float32Array(n);birth=new Float32Array(n).fill(-1);
+    // Regionen wie Spielflächen: zufällige Keime, jedes Feld gehört zum nächsten
+    const seeds=[];for(let i=0;i<n/7;i++)seeds.push([Math.random()*cols,Math.random()*rows]);
+    reg=new Int32Array(n);for(let y=0;y<rows;y++)for(let x=0;x<cols;x++){let b=0,bd=1e9;seeds.forEach((s,i)=>{const d=(s[0]-x)**2+(s[1]-y)**2;if(d<bd){bd=d;b=i}});reg[y*cols+x]=b;}
+    if(RM||dark){for(let k=0;k<(dark?5:6);k++)drop(0,true);draw(0);}}
+  function drop(t,instant){const x=Math.random()*cols|0,y=Math.random()*rows|0,i0=y*cols+x,bit=[1,2,4][Math.random()*3|0];
+    const r=reg[i0],q=[[i0,0]],seen=new Set([i0]);
+    while(q.length){const[i,d]=q.shift();let v=cell[i]|bit;if(v===7&&!dark)v=bit;cell[i]=v;birth[i]=instant?-9:t+d*70;
+      const cx=i%cols,cy=i/cols|0;[[1,0],[-1,0],[0,1],[0,-1]].forEach(([dx,dy])=>{const nx=cx+dx,ny=cy+dy;if(nx<0||ny<0||nx>=cols||ny>=rows)return;const j=ny*cols+nx;if(reg[j]===r&&!seen.has(j)){seen.add(j);q.push([j,d+1]);}});}}
+  function draw(t){ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);const g=4,rad=9;
+    for(let i=0;i<cell.length;i++){const x=(i%cols)*C,y=(i/cols|0)*C;
+      ctx.globalAlpha=dark?.07:.45;ctx.fillStyle='#fff';ctx.beginPath();ctx.roundRect(x+g/2,y+g/2,C-g,C-g,rad);ctx.fill();
+      if(!cell[i])continue;const age=birth[i]<0&&birth[i]!==-9?-1:(birth[i]===-9?1e9:t-birth[i]);if(age<0)continue;
+      const grow=Math.min(1,age/260),fade=birth[i]===-9?1:Math.max(0,1-(age-9000)/2500);
+      if(fade<=0){cell[i]=0;continue;}
+      const q=quiet&&x+C>quiet[0]&&x<quiet[2]&&y+C>quiet[1]&&y<quiet[3]?.3:1;const s=(C-g)*(.6+.4*grow);ctx.globalAlpha=A*q*fade*Math.min(1,grow*1.5);ctx.fillStyle=BIT[cell[i]];
+      ctx.beginPath();ctx.roundRect(x+C/2-s/2,y+C/2-s/2,s,s,rad);ctx.fill();}
+    ctx.globalAlpha=1;}
+  setup();if(RM)return;
+  let vis=true,next=0;new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(cv);
+  addEventListener('resize',()=>{clearTimeout(cv._r);cv._r=setTimeout(setup,200)});
+  (function loop(t){if(vis&&!document.hidden){if(t>next){drop(t);next=t+1500+Math.random()*1300;}draw(t);}requestAnimationFrame(loop);})(0);
+}
+document.querySelectorAll('canvas.field').forEach(pixelField);
+
+// Mischen: der Tropfen fliegt in den Farbklecks
+document.querySelectorAll('.pick').forEach(p=>p.onclick=()=>{const c=p.dataset.c,adding=!sel.has(c);
+  if(!adding||RM){adding?sel.add(c):sel.delete(c);upd();return;}
+  const a=p.getBoundingClientRect(),b=document.getElementById('blob').getBoundingClientRect();
+  const f=document.createElementNS('http://www.w3.org/2000/svg','svg');f.setAttribute('class','fly');f.setAttribute('viewBox','0 0 30 38');f.style.color=COL[c];f.innerHTML='<use href="#drop"/>';document.body.appendChild(f);
+  const x0=a.left+a.width/2-17,y0=a.top+a.height/2-21,x1=b.left+b.width/2-17,y1=b.top+b.height/2-21;
+  f.animate([{transform:`translate(${x0}px,${y0}px) scale(.6)`},{transform:`translate(${(x0+x1)/2}px,${Math.min(y0,y1)-90}px) scale(1.1)`,offset:.5},{transform:`translate(${x1}px,${y1}px) scale(.5)`,opacity:.3}],{duration:520,easing:'cubic-bezier(.4,0,.6,1)'}).onfinish=()=>{f.remove();sel.add(c);upd();};
+  sel.add(c);document.querySelectorAll('.pick').forEach(q=>q.classList.toggle('on',sel.has(q.dataset.c)));sel.delete(c);});
+
+// Galeriebilder malen sich beim Hineinscrollen von einem Punkt aus aus
+function stash(cv){const t=document.createElement('canvas');t.width=cv.width;t.height=cv.height;t.getContext('2d').drawImage(cv,0,0);cv._src=t;cv.getContext('2d').clearRect(0,0,cv.width,cv.height);}
+function paintIn(cv){if(!cv._src||cv._done)return;cv._done=1;const ctx=cv.getContext('2d'),tmp=cv._src;
+  const ox=Math.random()*cv.width,oy=Math.random()*cv.height,maxd=Math.hypot(cv.width,cv.height),t0=performance.now(),D=900;
+  (function f(t){const k=Math.min(1,Math.max(0,(t-t0)/D));ctx.clearRect(0,0,cv.width,cv.height);ctx.save();ctx.beginPath();ctx.arc(ox,oy,maxd*k*k*(3-2*k),0,7);ctx.clip();ctx.drawImage(tmp,0,0);ctx.restore();if(k<1)requestAnimationFrame(f);})(t0);}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);
+  if(e.target.matches('.ranks'))e.target.classList.remove('wait');else e.target.querySelectorAll('canvas').forEach((c,i)=>setTimeout(()=>paintIn(c),i*90));}}),{threshold:.35});
+const _ra=renderAlbums;renderAlbums=function(){_ra();document.querySelectorAll('.album').forEach(a=>{if(!RM){a.querySelectorAll('canvas').forEach(stash);}io.observe(a);});};
+if(CAT)renderAlbums();
+document.querySelectorAll('.ranks').forEach(r=>RM?r.classList.remove('wait'):io.observe(r));
+
+// Pixel-Symbole statt Emojis
+const ICONS={
+ sun:['..y.y..','.yyyyy.','yyoooyy','.yoooy.','yyoooyy','.yyyyy.','..y.y..'],
+ frame:['nnnnnnn','nbbbbbn','nbbybbn','nbggbbn','nggggpn','nggggpn','nnnnnnn'],
+ plane:['...b...','..bbb..','.bbbbb.','bbbbbbb','...b...','..bbb..','.......'],
+ chat:['.ppppp.','ppppppp','ppyprpp','ppppppp','.ppppp.','.pp....','p......']};
+document.querySelectorAll('canvas.pxi').forEach(c=>{const rows=ICONS[c.dataset.ic],x=c.getContext('2d'),n=7,cs=c.width/n,g=cs*.14;
+  rows.forEach((r,i)=>[...r].forEach((ch,j)=>{if(ch==='.')return;x.fillStyle=PAL[ch];x.beginPath();x.roundRect(j*cs+g/2,i*cs+g/2,cs-g,cs-g,cs*.25);x.fill();}));});
+
 </script>
 <script data-goatcounter="https://colordrops.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
