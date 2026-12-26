@@ -58,13 +58,18 @@ header .s{color:var(--sub);font-size:13px}
 .praise{position:absolute;left:50%;top:42%;transform:translate(-50%,-50%) scale(.6);font-size:44px;font-weight:900;color:#ffd34a;-webkit-text-stroke:2px #5a2a9a;text-shadow:0 4px 0 #5a2a9a;opacity:0;pointer-events:none;white-space:nowrap}
 .praise.show{animation:praise 1s ease forwards}
 @keyframes praise{20%{opacity:1;transform:translate(-50%,-50%) scale(1.1)}70%{opacity:1;transform:translate(-50%,-60%) scale(1)}100%{opacity:0;transform:translate(-50%,-75%) scale(1)}}
-.palette{display:flex;justify-content:center;gap:14px;background:#fff;border-radius:99px;padding:10px 14px;margin:14px auto 0;box-shadow:0 6px 20px rgba(60,40,100,.08);align-items:center}
-.pc{border:0;width:66px;height:66px;border-radius:50%;cursor:pointer;display:grid;place-items:center;color:#fff;transition:transform .15s,box-shadow .15s;box-shadow:inset 0 -5px 0 rgba(0,0,0,.14)}
-.pc svg{width:24px;height:30px}
-.pc.on{transform:scale(1.12);box-shadow:inset 0 -5px 0 rgba(0,0,0,.14),0 0 0 4px #fff,0 0 0 8px var(--c)}
-.pc-l{font-size:11px;color:var(--sub);text-align:center;margin-top:3px}
-.tool{border:0;width:42px;height:42px;border-radius:50%;background:#f3f0fa;color:var(--ink);font:900 18px Nunito,sans-serif;cursor:pointer}
-.tool:disabled{opacity:.35}
+.palette{display:flex;justify-content:center;gap:18px;background:#fff;border-radius:34px;padding:14px 22px 10px;margin:14px auto 0;width:max-content;box-shadow:0 6px 20px rgba(60,40,100,.08)}
+.pw{display:flex;flex-direction:column;align-items:center}
+.pc{border:0;width:62px;height:62px;border-radius:50%;cursor:pointer;display:grid;place-items:center;color:#fff;transition:transform .15s,box-shadow .15s;box-shadow:inset 0 -5px 0 rgba(0,0,0,.14);margin:5px}
+.pc svg{width:22px;height:28px}
+.pc.on{transform:translateY(-3px);box-shadow:inset 0 -5px 0 rgba(0,0,0,.14),0 0 0 3px #fff,0 0 0 6px var(--c),0 8px 14px rgba(0,0,0,.12)}
+.pc-l{font-size:12px;font-weight:800;color:var(--sub);text-align:center;margin-top:4px;transition:color .15s}
+.pw.on .pc-l{color:var(--ink)}
+.tools{display:flex;justify-content:center;gap:10px;margin-top:12px}
+.tool{display:inline-flex;align-items:center;gap:7px;border:0;height:40px;padding:0 16px;border-radius:99px;background:#fff;color:var(--ink);font:800 14px Nunito,sans-serif;cursor:pointer;box-shadow:0 3px 10px rgba(60,40,100,.08);transition:opacity .15s,transform .1s}
+.tool svg{width:18px;height:18px}
+.tool:active{transform:scale(.96)}
+.tool:disabled{opacity:.4;cursor:default}
 .hint{text-align:center;color:var(--sub);font-size:14px;margin-top:12px;min-height:40px}
 .hint b{color:var(--ink)}
 .overlay{position:fixed;inset:0;background:rgba(44,38,61,.45);display:none;align-items:center;justify-content:center;padding:20px;z-index:10;backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
@@ -109,11 +114,13 @@ header .s{color:var(--sub);font-size:13px}
   </div>
   <div class="boardwrap"><div class="board" id="board"></div><div class="praise" id="praise"></div></div>
   <div class="palette">
-    <button class="tool" id="undo" aria-label="Undo">&#8630;</button>
-    <div><button class="pc on" data-bit="1" style="background:var(--r);--c:var(--r)"><svg><use href="#drop"/></svg></button><div class="pc-l"><span data-en>Red</span><span data-de>Rot</span></div></div>
-    <div><button class="pc" data-bit="2" style="background:var(--y);--c:var(--y)"><svg><use href="#drop"/></svg></button><div class="pc-l"><span data-en>Yellow</span><span data-de>Gelb</span></div></div>
-    <div><button class="pc" data-bit="4" style="background:var(--b);--c:var(--b)"><svg><use href="#drop"/></svg></button><div class="pc-l"><span data-en>Blue</span><span data-de>Blau</span></div></div>
-    <button class="tool" id="restart" aria-label="Restart">&#8635;</button>
+    <div class="pw on"><button class="pc on" data-bit="1" style="background:var(--r);--c:var(--r)"><svg><use href="#drop"/></svg></button><div class="pc-l"><span data-en>Red</span><span data-de>Rot</span></div></div>
+    <div class="pw"><button class="pc" data-bit="2" style="background:var(--y);--c:var(--y)"><svg><use href="#drop"/></svg></button><div class="pc-l"><span data-en>Yellow</span><span data-de>Gelb</span></div></div>
+    <div class="pw"><button class="pc" data-bit="4" style="background:var(--b);--c:var(--b)"><svg><use href="#drop"/></svg></button><div class="pc-l"><span data-en>Blue</span><span data-de>Blau</span></div></div>
+  </div>
+  <div class="tools">
+    <button class="tool" id="undo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg><span data-en>Undo</span><span data-de>Zurück</span></button>
+    <button class="tool" id="restart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg><span data-en>Restart</span><span data-de>Neu starten</span></button>
   </div>
   <div class="hint" id="hint"></div>
 </div>
@@ -203,7 +210,7 @@ function win(){const over=used-lv.par,s=over<=0?3:over===1?2:1;stars[lv.id]=Math
   const last=idx===LEVELS.length-1;$('next').style.display=last?'none':'block';$('again').style.display=s<3?'block':'none';
   $('winget').style.display=(idx===2||last||idx>=3)?'block':'none';
   renderHeader();setTimeout(()=>{$('win').classList.add('show');if(last)setTimeout(()=>{$('win').classList.remove('show');$('done').classList.add('show');track('all-done');},2600);},500);}
-document.querySelectorAll('.pc').forEach(b=>b.onclick=()=>{sel=+b.dataset.bit;document.querySelectorAll('.pc').forEach(x=>x.classList.toggle('on',x===b));tone(400+sel*60,.08,'sine',.08);});
+document.querySelectorAll('.pc').forEach(b=>b.onclick=()=>{sel=+b.dataset.bit;document.querySelectorAll('.pc').forEach(x=>{x.classList.toggle('on',x===b);x.parentNode.classList.toggle('on',x===b);});tone(400+sel*60,.08,'sine',.08);});
 $('undo').onclick=()=>{if(!hist.length||busy)return;board=hist.pop();used--;paint(true);updateStats();hintText();tone(300,.1,'sine',.08,.7);};
 $('restart').onclick=()=>{if(busy)return;load(idx);};
 $('next').onclick=()=>{$('win').classList.remove('show');load(idx+1);};

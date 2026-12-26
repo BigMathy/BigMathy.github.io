@@ -49,6 +49,9 @@ nav .sp{flex:1}
 .btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(44,38,61,.3)}
 .btn small{display:block;font-size:12px;opacity:.75;font-weight:800;line-height:1}
 .btn .t{line-height:1.15}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:stretch}
+.ctas .btn{min-height:64px;box-sizing:border-box}
+.btn.light{background:#fff;color:var(--ink)}
 .btn.sm{padding:9px 18px;font-size:15px;box-shadow:none}
 .drop-ic{width:22px;height:28px;flex:none}
 
@@ -61,10 +64,10 @@ nav .sp{flex:1}
 .hero p.sub{color:var(--sub);font-size:19px;margin:14px 0 28px;max-width:480px}
 .meta{display:flex;gap:16px;flex-wrap:wrap;margin-top:18px;color:var(--sub);font-size:15px}
 .meta b{color:var(--ink)}
-.phones{position:relative;height:620px}
-.phone{position:absolute;width:270px;border-radius:44px;background:#16151c;padding:10px;box-shadow:0 30px 60px rgba(60,40,100,.25),inset 0 0 0 2px #2c2b34}
-.phone img{display:block;width:100%;border-radius:35px;aspect-ratio:540/1015;object-fit:cover}
-.phone.c{left:50%;top:10px;transform:translateX(-50%);z-index:3;width:290px}
+.phones{position:relative;height:660px}
+.phone{position:absolute;width:262px;border-radius:44px;background:#16151c;padding:10px;box-shadow:0 30px 60px rgba(60,40,100,.25),inset 0 0 0 2px #2c2b34}
+.phone img{display:block;width:100%;border-radius:35px;aspect-ratio:585/1266;object-fit:cover}
+.phone.c{left:50%;top:0;transform:translateX(-50%);z-index:3;width:290px}
 .phone.l{left:2%;top:70px;transform:rotate(-9deg) scale(.86);z-index:2;opacity:.98}
 .phone.r{right:2%;top:70px;transform:rotate(9deg) scale(.86);z-index:2;opacity:.98}
 .float{position:absolute;z-index:4;animation:bob 4s ease-in-out infinite}
@@ -135,9 +138,10 @@ html[lang=de] [data-en]{display:none!important}
 @media (max-width:900px){
   .hero .wrap{grid-template-columns:1fr;text-align:center}
   .hero p.sub{margin-left:auto;margin-right:auto}
+  .ctas{justify-content:center}
   .meta{justify-content:center}
-  .phones{height:540px;max-width:460px;margin:0 auto;width:100%}
-  .phone.c{width:250px}.phone.l,.phone.r{width:220px;top:80px}
+  .phones{height:530px;max-width:460px;margin:0 auto;width:100%}
+  .phone.c{width:240px}.phone.l,.phone.r{width:220px;top:80px}
   .steps,.feats{grid-template-columns:1fr 1fr}
   .mix{grid-template-columns:1fr;text-align:center}
   .eq{transform:rotate(90deg)}
@@ -179,14 +183,16 @@ html[lang=de] [data-en]{display:none!important}
         <span data-en>A cozy puzzle game: drop red, yellow and blue, watch the colors mix and spread, and paint pixel art with as few drops as possible.</span>
         <span data-de>Ein gemütliches Puzzlespiel: Tropfe Rot, Gelb und Blau, sieh zu, wie sich die Farben mischen und ausbreiten, und male Pixelbilder mit so wenigen Tropfen wie möglich.</span>
       </p>
-      <a class="btn" href="app/?from=website"><svg class="drop-ic" style="color:#fff"><use href="#drop"/></svg><span class="t"><small data-en>Free on the</small><small data-de>Kostenlos im</small>App Store</span></a>
-      <a class="btn" href="play/" style="background:#fff;color:var(--ink);margin-left:8px"><span class="t"><small data-en>No download</small><small data-de>Ohne Download</small><span data-en>Play now</span><span data-de>Jetzt spielen</span></span></a>
+      <div class="ctas">
+        <a class="btn" href="app/?from=website"><svg class="drop-ic" style="color:#fff"><use href="#drop"/></svg><span class="t"><small data-en>Free on the</small><small data-de>Kostenlos im</small>App Store</span></a>
+        <a class="btn light" href="play/"><svg viewBox="0 0 24 24" class="drop-ic" style="color:var(--b)"><path fill="currentColor" d="M7 4.5v15a1 1 0 0 0 1.5.9l12-7.5a1 1 0 0 0 0-1.8l-12-7.5A1 1 0 0 0 7 4.5z"/></svg><span class="t"><small data-en>No download</small><small data-de>Ohne Download</small><span data-en>Play now</span><span data-de>Jetzt spielen</span></span></a>
+      </div>
       <div class="meta"><span><b>110+</b> <span data-en>pictures</span><span data-de>Bilder</span></span><span><b>10</b> <span data-en>islands</span><span data-de>Inseln</span></span><span><b>iPhone</b> &amp; <b>iPad</b></span></div>
     </div>
     <div class="phones">
-      <div class="phone l"><img src="img/home.jpg" alt="Color Drops home screen" loading="eager"></div>
-      <div class="phone r"><img src="img/map.jpg" alt="World map with islands" loading="eager"></div>
-      <div class="phone c"><img src="img/play.jpg" alt="Color Drops gameplay" loading="eager"></div>
+      <div class="phone l"><img src="img/home-full.jpg" alt="Color Drops home screen" loading="eager"></div>
+      <div class="phone r"><img src="img/map-full.jpg" alt="World map with islands" loading="eager"></div>
+      <div class="phone c"><img src="img/play-full.jpg" alt="Color Drops gameplay" loading="eager"></div>
       <svg class="float d1" width="54" height="68" style="color:var(--r)"><use href="#drop"/></svg>
       <svg class="float d2" width="44" height="56" style="color:var(--y)"><use href="#drop"/></svg>
       <svg class="float d3" width="50" height="63" style="color:var(--b)"><use href="#drop"/></svg>
