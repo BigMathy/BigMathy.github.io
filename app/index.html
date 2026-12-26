@@ -21,7 +21,7 @@ p{color:#6e6884}
 // === Einstellungen ===
 // goat: Name des GoatCounter-Kontos (z. B. 'colordrops' fuer colordrops.goatcounter.com), leer = kein Klick-Zaehler
 // pt:   Provider Token aus dem App Store Connect Kampagnenlink-Generator, leer = keine Apple-Kampagnen
-const CFG={goat:'',pt:''};
+const CFG={goat:'colordrops',pt:''};
 (function(){
   let src='direct';
   try{src=(new URLSearchParams(location.search).get('from')||'direct').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,30)||'direct';}catch(e){}

@@ -330,5 +330,6 @@ function renderAlbums(){
 fetch('Bilder.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{CAT=d;renderAlbums();}).catch(()=>{document.getElementById('albums').style.display='none';});
 window.addEventListener('langchange',renderAlbums);
 </script>
+<script data-goatcounter="https://colordrops.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
