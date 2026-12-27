@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wall of Fame – Color Drops</title>
+<meta name="description" content="Everyone who commented, shared or supported Color Drops gets pinned on the Wall of Fame. Comment under a video to get on it.">
+<meta name="theme-color" content="#f4eefe">
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="canonical" href="https://bigmathy.github.io/wall-of-fame/">
+<meta property="og:title" content="Color Drops – Wall of Fame">
+<meta property="og:description" content="Comment under a Color Drops video and get pinned on the wall.">
+<meta property="og:image" content="https://bigmathy.github.io/img/og.jpg">
+<style>
+@font-face{font-family:Nunito;font-weight:700;font-display:swap;src:url(../fonts/nunito-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:900;font-display:swap;src:url(../fonts/nunito-latin-900-normal.woff2) format("woff2")}
+:root{--ink:#2c263d;--sub:#6e6884;--r:#ff5e66;--y:#ffc938;--o:#ff943d;--b:#4587ff;--p:#a169f5;--g:#38c787;--n:#8c614d}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:18px/1.55 Nunito,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-weight:700;
+  background:linear-gradient(160deg,#efe8ff 0%,#fbf7f0 45%,#ffe9e2 100%);min-height:100vh;-webkit-font-smoothing:antialiased}
+html:not([lang=de]) [data-de]{display:none!important}
+html[lang=de] [data-en]{display:none!important}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(251,247,240,.75);border-bottom:1px solid rgba(44,38,61,.06)}
+nav .wrap{display:flex;align-items:center;gap:14px;height:66px}
+.brand{white-space:nowrap;display:flex;align-items:center;gap:10px;font-weight:900;font-size:21px;color:var(--ink);text-decoration:none}
+.brand img{width:38px;height:38px;border-radius:10px}
+.sp{flex:1}
+.lang{display:flex;background:#fff;border-radius:99px;padding:4px;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.lang button{border:0;background:none;font:inherit;font-weight:900;font-size:14px;color:var(--sub);padding:5px 11px;border-radius:99px;cursor:pointer}
+.lang button.on{background:var(--ink);color:#fff}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;text-decoration:none;font-weight:900;border-radius:99px;padding:15px 28px;font-size:18px}
+.btn.light{background:#fff;color:var(--ink)}
+.btn.sm{padding:9px 18px;font-size:15px}
+.btn:focus-visible,.lang button:focus-visible{outline:3px solid var(--b);outline-offset:3px}
+
+header.wrap{text-align:center;padding:56px 22px 30px}
+.title{font-weight:900;font-size:clamp(44px,8vw,84px);line-height:1;letter-spacing:-.02em}
+.title span{display:inline-block}
+.lead{color:var(--sub);font-size:19px;max-width:560px;margin:16px auto 0}
+.count{display:inline-block;margin-top:18px;background:#fff;border-radius:99px;padding:6px 16px;font-weight:900;font-size:15px;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+
+/* Pinnwand */
+.board{position:relative;border-radius:22px;padding:34px 26px 40px;
+  background:#c9955f radial-gradient(rgba(122,78,42,.28) 1.2px,transparent 1.6px) 0 0/9px 9px;
+  border:12px solid #7a4e2a;box-shadow:inset 0 2px 14px rgba(0,0,0,.25),0 18px 40px rgba(122,78,42,.25)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:30px 22px}
+.note{position:relative;background:#fffdf7;border-radius:6px;padding:26px 16px 16px;text-align:center;
+  box-shadow:0 8px 16px rgba(60,35,15,.28);transform:rotate(var(--rot));transition:transform .25s}
+.note:hover{transform:rotate(0) scale(1.03)}
+.pin{position:absolute;top:-9px;left:50%;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:var(--pc);
+  box-shadow:inset -3px -3px 0 rgba(0,0,0,.18),0 3px 4px rgba(0,0,0,.3)}
+.ava{width:84px;height:84px;margin:0 auto 10px;display:grid;grid-template-columns:repeat(7,1fr);gap:2px;padding:5px;background:#f1eee8;border-radius:12px}
+.ava i{border-radius:3px}
+.name{font-weight:900;font-size:21px;line-height:1.15;overflow-wrap:break-word}
+.plat{display:inline-block;margin:6px 0 8px;font-size:13px;font-weight:900;color:#fff;border-radius:99px;padding:2px 10px}
+.what{color:var(--sub);font-size:15px;line-height:1.35}
+.new .note{animation:pinIn .7s cubic-bezier(.3,1.5,.5,1) both;animation-delay:calc(var(--i)*90ms)}
+@keyframes pinIn{from{opacity:0;transform:translateY(-30px) rotate(calc(var(--rot)*-3)) scale(.9)}}
+.empty{border:3px dashed rgba(255,253,247,.7);border-radius:6px;display:flex;align-items:center;justify-content:center;text-align:center;
+  color:#fffdf7;font-weight:900;padding:20px;min-height:200px;font-size:17px}
+
+.how{padding:60px 0 30px;text-align:center}
+.how h2{font-weight:900;font-size:clamp(30px,4.4vw,42px);margin:0}
+.steps{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin:26px 0 30px}
+.step{background:#fff;border-radius:20px;padding:16px 22px;max-width:300px;text-align:left;box-shadow:0 1px 8px rgba(0,0,0,.05)}
+.step b{display:block;font-size:18px}
+.step>span{color:var(--sub);font-size:16px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+footer{text-align:center;color:var(--sub);font-size:14px;padding:40px 0 50px}
+footer a{color:var(--sub)}
+@media (prefers-reduced-motion:reduce){.new .note{animation:none}.note,.note:hover{transition:none}}
+@media (max-width:560px){nav .btn.light{display:none}.board{padding:28px 14px 30px;border-width:9px}.grid{grid-template-columns:1fr 1fr;gap:24px 12px}.ava{width:66px;height:66px}.name{font-size:15px}.brand{font-size:0;gap:0}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../img/icon.png" alt="">Color Drops</a>
+    <div class="sp"></div>
+    <div class="lang" role="group" aria-label="Language"><button type="button" data-l="en">EN</button><button type="button" data-l="de">DE</button></div>
+    <a class="btn sm light" href="../play/"><span data-en>Play</span><span data-de>Spielen</span></a>
+    <a class="btn sm" href="../app/?from=wall-of-fame"><span data-en>Download</span><span data-de>Laden</span></a>
+  </div>
+</nav>
+
+<header class="wrap">
+  <div class="title" aria-label="Wall of Fame"><span style="color:var(--r)">Wall</span> <span style="color:var(--b)">of</span> <span style="color:var(--o)">Fame</span></div>
+  <p class="lead">
+    <span data-en>Everyone who comments, shares or supports Color Drops gets pinned here. And maybe in the next video too.</span>
+    <span data-de>Wer kommentiert, teilt oder Color Drops unterstützt, wird hier angepinnt. Und vielleicht auch im nächsten Video.</span>
+  </p>
+  <div class="count" id="count"></div>
+</header>
+
+<main class="wrap">
+  <div class="board"><div class="grid new" id="grid"></div></div>
+
+  <section class="how">
+    <h2><span data-en>Get on the wall</span><span data-de>So kommst du an die Wand</span></h2>
+    <div class="steps">
+      <div class="step"><b><span data-en>Comment</span><span data-de>Kommentieren</span></b><span data-en>Write under any Color Drops video on YouTube, TikTok or Instagram.</span><span data-de>Schreib unter ein Color-Drops-Video auf YouTube, TikTok oder Instagram.</span></div>
+      <div class="step"><b><span data-en>Tell us what to paint</span><span data-de>Sag uns, was wir malen sollen</span></b><span data-en>The best ideas become new pictures in the game.</span><span data-de>Die besten Ideen werden neue Bilder im Spiel.</span></div>
+      <div class="step"><b><span data-en>Get pinned</span><span data-de>Angepinnt werden</span></b><span data-en>Your name lands on this wall and on the wall in the videos.</span><span data-de>Dein Name kommt auf diese Wand und auf die Pinnwand in den Videos.</span></div>
+    </div>
+    <div class="ctas">
+      <a class="btn" href="../app/?from=wall-of-fame"><span data-en>Get Color Drops free</span><span data-de>Color Drops gratis laden</span></a>
+      <a class="btn light" href="../play/"><span data-en>Try it in the browser</span><span data-de>Im Browser ausprobieren</span></a>
+    </div>
+  </section>
+</main>
+
+<footer><a href="../">Color Drops</a> &middot; <a href="../datenschutz.html"><span data-en>Privacy Policy</span><span data-de>Datenschutz</span></a></footer>
+
+<script>
+// Neue Fans einfach oben in diese Liste schreiben (neueste zuerst).
+// p: youtube | tiktok | instagram   en/de: wofür sie an der Wand sind
+const FANS=[
+  {name:'bxn',p:'tiktok',en:'Asked: tell us more about the game',de:'Hat gefragt: erzähl mehr über das Spiel'},
+  {name:'King_one2011',p:'tiktok',en:'Said hello on TikTok',de:'Hat auf TikTok Hallo gesagt'},
+  {name:'Ghost edit king',p:'youtube',en:'First fan on the wall, seen in Part 6',de:'Erster Fan an der Wand, zu sehen in Teil 6'}
+];
+const PL={youtube:['YouTube','#ff3d3d'],tiktok:['TikTok','#2c263d'],instagram:['Instagram','#a169f5']};
+const PAL=['#ff5e66','#ffc938','#ff943d','#4587ff','#a169f5','#38c787','#8c614d'];
+function hash(s){let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
+function rng(seed){return()=>{seed=Math.imul(seed^seed>>>15,seed|1);seed^=seed+Math.imul(seed^seed>>>7,seed|61);return((seed^seed>>>14)>>>0)/4294967296}}
+// Pixel-Avatar: 7x7, gespiegelt, zwei Farben aus der Spiel-Palette
+function avatar(name){
+  const r=rng(hash(name.toLowerCase()));const a=PAL[Math.floor(r()*7)];let b=PAL[Math.floor(r()*7)];if(b===a)b=PAL[(PAL.indexOf(a)+3)%7];
+  const cells=[];for(let y=0;y<7;y++)for(let x=0;x<4;x++){const v=r();cells[y*7+x]=cells[y*7+6-x]=v<.42?a:v<.62?b:'transparent'}
+  return cells.map(c=>`<i style="background:${c}"></i>`).join('');
+}
+function esc(s){return s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function render(){
+  const de=document.documentElement.lang==='de';
+  const g=document.getElementById('grid');
+  g.innerHTML=FANS.map((f,i)=>{const r=rng(hash(f.name)+7);const rot=((r()*6)-3).toFixed(1);const pin=PAL[Math.floor(r()*6)];const pl=PL[f.p]||['',''];
+    return `<div class="note" style="--rot:${rot}deg;--i:${i};--pc:${pin}"><span class="pin"></span><div class="ava" aria-hidden="true">${avatar(f.name)}</div><div class="name">${esc(f.name)}</div><span class="plat" style="background:${pl[1]}">${pl[0]}</span><div class="what">${esc(de?f.de:f.en)}</div></div>`}).join('')
+    +`<div class="empty">${de?'Dein Name<br>kommt hierhin':'Your name<br>goes here'}</div>`;
+  document.getElementById('count').textContent=de?`${FANS.length} Fans angepinnt`:`${FANS.length} fans pinned`;
+}
+(function(){
+  let l=null;try{l=localStorage.getItem('cd-lang')}catch(e){}
+  if(!l)l=(navigator.language||'en').toLowerCase().startsWith('de')?'de':'en';
+  const set=x=>{document.documentElement.lang=x;document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===x));try{localStorage.setItem('cd-lang',x)}catch(e){};render();document.getElementById('grid').classList.remove('new')};
+  document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>set(b.dataset.l));
+  document.documentElement.lang=l;document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));render();
+})();
+</script>
+<script data-goatcounter="https://colordrops.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
