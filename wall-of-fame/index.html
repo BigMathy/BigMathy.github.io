@@ -113,15 +113,8 @@ footer a{color:var(--sub)}
 
 <footer><a href="../">Color Drops</a> &middot; <a href="../datenschutz.html"><span data-en>Privacy Policy</span><span data-de>Datenschutz</span></a></footer>
 
+<script src="fans.js"></script>
 <script>
-// Neue Fans einfach oben in diese Liste schreiben (neueste zuerst).
-// p: youtube | tiktok | instagram   en/de: wofür sie an der Wand sind
-const FANS=[
-  {name:'Tara 🍉',p:'tiktok',en:'Counted along: FOUR',de:'Hat mitgezählt: FOUR'},
-  {name:'bxn',p:'tiktok',en:'Asked: tell us more about the game',de:'Hat gefragt: erzähl mehr über das Spiel'},
-  {name:'King_one2011',p:'tiktok',en:'Said hello on TikTok',de:'Hat auf TikTok Hallo gesagt'},
-  {name:'Ghost edit king',p:'youtube',en:'First fan on the wall, seen in Part 6',de:'Erster Fan an der Wand, zu sehen in Teil 6'}
-];
 const PL={youtube:['YouTube','#ff3d3d'],tiktok:['TikTok','#2c263d'],instagram:['Instagram','#a169f5']};
 const PAL=['#ff5e66','#ffc938','#ff943d','#4587ff','#a169f5','#38c787','#8c614d'];
 function hash(s){let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}

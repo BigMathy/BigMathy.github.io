@@ -145,6 +145,21 @@ footer{padding:46px 0 60px;color:var(--sub);font-size:15px;text-align:center}
 footer a{color:var(--sub);margin:0 10px}
 footer .links{margin-bottom:12px}
 
+/* Wall of Fame Teaser */
+.wof{display:grid;grid-template-columns:1fr 1.25fr;gap:34px;align-items:center}
+.wof h2{text-align:left}
+.wof .lead{text-align:left;margin:14px 0 24px}
+.cork{border-radius:20px;border:10px solid #7a4e2a;padding:30px 18px 24px;background:#c9955f radial-gradient(rgba(122,78,42,.28) 1.2px,transparent 1.6px) 0 0/9px 9px;
+  box-shadow:inset 0 2px 12px rgba(0,0,0,.25),0 16px 34px rgba(122,78,42,.22);display:flex;flex-wrap:wrap;gap:22px 14px;justify-content:center;text-decoration:none;color:var(--ink)}
+.mini{position:relative;background:#fffdf7;border-radius:5px;padding:16px 14px 10px;min-width:118px;text-align:center;box-shadow:0 6px 12px rgba(60,35,15,.26);transform:rotate(var(--rot));transition:transform .25s}
+.cork:hover .mini{transform:rotate(0)}
+.mini::before{content:"";position:absolute;top:-8px;left:50%;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--pc);box-shadow:inset -2px -2px 0 rgba(0,0,0,.18),0 2px 3px rgba(0,0,0,.3)}
+.mini b{display:block;font-weight:900;font-size:16px;line-height:1.2}
+.mini small{font-size:12px;font-weight:900;color:var(--sub)}
+.mini.you{background:none;border:3px dashed rgba(255,253,247,.75);box-shadow:none;color:#fffdf7;display:flex;align-items:center;justify-content:center}
+.mini.you::before{display:none}
+@media (max-width:860px){.wof{grid-template-columns:1fr;text-align:center}.wof h2,.wof .lead{text-align:center}}
+@media (prefers-reduced-motion:reduce){.mini{transition:none}}
 html:not([lang=de]) [data-de]{display:none!important}
 html[lang=de] [data-en]{display:none!important}
 
@@ -285,6 +300,20 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--b);outline-offset:3
   </div>
 </section>
 
+<section id="wall-of-fame" style="padding-top:20px">
+  <div class="wrap wof">
+    <div>
+      <h2><span data-en>Wall of Fame</span><span data-de>Wall of Fame</span></h2>
+      <p class="lead">
+        <span data-en>Comment under any Color Drops video and get pinned on the wall, here and in the next video.</span>
+        <span data-de>Kommentiere unter einem Color-Drops-Video und werde an die Wand gepinnt, hier und im nächsten Video.</span>
+      </p>
+      <a class="btn" href="wall-of-fame/"><span data-en>See the wall</span><span data-de>Zur Wand</span></a>
+    </div>
+    <a class="cork" id="wofCork" href="wall-of-fame/" aria-label="Wall of Fame"></a>
+  </div>
+</section>
+
 <section style="padding-top:10px">
   <div class="final">
     <canvas class="field" data-alpha=".55" aria-hidden="true"></canvas>
@@ -417,6 +446,17 @@ const ICONS={
 document.querySelectorAll('canvas.pxi').forEach(c=>{const rows=ICONS[c.dataset.ic],x=c.getContext('2d'),n=7,cs=c.width/n,g=cs*.14;
   rows.forEach((r,i)=>[...r].forEach((ch,j)=>{if(ch==='.')return;x.fillStyle=PAL[ch];x.beginPath();x.roundRect(j*cs+g/2,i*cs+g/2,cs-g,cs-g,cs*.25);x.fill();}));});
 
+</script>
+<script src="wall-of-fame/fans.js"></script>
+<script>
+(function(){
+  const PAL=['#ff5e66','#ffc938','#ff943d','#4587ff','#a169f5','#38c787'];const PN={youtube:'YouTube',tiktok:'TikTok',instagram:'Instagram'};
+  const esc=x=>x.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  function draw(){const el=document.getElementById('wofCork');if(!el||!window.FANS)return;const de=document.documentElement.lang==='de';
+    el.innerHTML=FANS.slice(0,5).map((f,i)=>`<span class="mini" style="--rot:${[-3,2,-1.5,3,-2][i%5]}deg;--pc:${PAL[i%6]}"><b>${esc(f.name)}</b><small>${PN[f.p]||''}</small></span>`).join('')
+      +`<span class="mini you"><b>${de?'Du?':'You?'}</b></span>`;}
+  draw();window.addEventListener('langchange',draw);
+})();
 </script>
 <script data-goatcounter="https://colordrops.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
