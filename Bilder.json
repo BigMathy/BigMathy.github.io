@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "albums": [
     {
       "en": "First Pictures",
@@ -83,8 +83,8 @@
           "de": "Rot + Gelb = Orange"
         },
         "text": {
-          "en": "Color flows into all connected tiles of the same color – and mixes in.",
-          "de": "Die Farbe fließt in alle verbundenen Felder mit derselben Farbe – und mischt sich hinein."
+          "en": "Pick a color and tap a tile. The color flows into all connected tiles of the same color – and mixes in.",
+          "de": "Wähle eine Farbe und tippe auf ein Feld. Die Farbe fließt in alle verbundenen Felder mit derselben Farbe – und mischt sich hinein."
         },
         "mix": [
           1,
@@ -93,14 +93,15 @@
         ],
         "steps": [
           {
-            "en": "Tap the yellow with red",
-            "de": "Tippe mit Rot auf das Gelb"
+            "en": "Pick red below, then tap the yellow. The dots show: it must turn orange!",
+            "de": "Wähle unten Rot und tippe aufs Gelb. Die Punkte zeigen: hier muss Orange hin!"
           },
           {
-            "en": "Great! Now yellow on the red",
-            "de": "Super! Jetzt Gelb auf das Rot"
+            "en": "Great! Now yellow on the red – until every dot is gone",
+            "de": "Super! Jetzt Gelb aufs Rot – bis alle Punkte weg sind"
           }
-        ]
+        ],
+        "dot": true
       }
     },
     {
@@ -219,6 +220,72 @@
           {
             "en": "Now it's all one area – blue on top!",
             "de": "Jetzt ist alles eine Fläche – Blau drauf!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "kuerbis",
+      "name": {
+        "en": "Pumpkin",
+        "de": "Kürbis"
+      },
+      "album": 0,
+      "target": [
+        "..ng.",
+        ".ooo.",
+        "ooooo",
+        "ooooo",
+        ".ooo."
+      ],
+      "start": [
+        "..og.",
+        ".rrr.",
+        "rrrrr",
+        "rrrrr",
+        ".rrr."
+      ],
+      "solution": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "reserve": 2,
+      "lesson": {
+        "title": {
+          "en": "Finish one color first",
+          "de": "Erst eine Farbe fertig malen"
+        },
+        "text": {
+          "en": "Careful: if an area gets the same color as its neighbor, both stick together forever. The stem is already orange – so make it brown first, then the pumpkin orange.",
+          "de": "Achtung: Bekommt eine Fläche die gleiche Farbe wie ihr Nachbar, kleben beide für immer zusammen. Der Stiel ist schon orange – mach ihn zuerst braun, dann erst den Kürbis orange."
+        },
+        "mix": [
+          3,
+          4,
+          7
+        ],
+        "trap": [
+          3,
+          1,
+          2,
+          7
+        ],
+        "steps": [
+          {
+            "en": "Finish the stem first: blue on the orange stem",
+            "de": "Zuerst den Stiel fertig: Blau auf den orangen Stiel"
+          },
+          {
+            "en": "Now yellow on the red – the pumpkin turns orange!",
+            "de": "Jetzt Gelb aufs Rot – der Kürbis wird orange!"
           }
         ]
       }
