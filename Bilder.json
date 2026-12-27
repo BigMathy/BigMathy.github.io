@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "albums": [
     {
       "en": "First Pictures",
@@ -809,65 +809,86 @@
       },
       "album": 1,
       "target": [
-        "bbbbgbbyy",
-        "bbbbgbbgy",
-        "bgbbgbbgb",
-        "bgbbgbbgb",
-        "bggggbbgb",
-        "bbbbggggb",
-        "bbbbgbbbb",
-        "yyyygyyyy",
-        "yyyyyyyyy"
+        "bbbbbbbbbbbb",
+        "bb..brbbbyyy",
+        "bb.bgggbbyyb",
+        "bbbbgggbbbbb",
+        "bgbbgggbbbbb",
+        "bgbbgggbbgbb",
+        "bggggggbbgbb",
+        "bbbbggggggbb",
+        "bbbbgggbbbbb",
+        "bbbbgggbbbbb",
+        "yyyyyyoyyyyy",
+        "yyoyyyyyyoyy"
       ],
       "start": [
-        "....y.b..",
-        "....ybby.",
-        ".g..yb.yb",
-        ".y..y..yb",
-        "byyy.b.yb",
-        "bbbb..y.b",
-        "bbbb.bbbb",
-        "....y....",
-        "........."
+        "bbbbb.bbbbbb",
+        "bb..brb..yyy",
+        "bb.b..y..yy.",
+        "bbbby.y.....",
+        "bybbyyy.....",
+        "bybbyyy..y..",
+        "b.y.y.y..y..",
+        "bbbbyy.yyy.b",
+        "bbbbyy.bbbbb",
+        "bbbbyyybbbbb",
+        "......r....y",
+        "..y......oyy"
       ],
       "solution": [
         [
           0,
-          0,
+          5,
           4
         ],
         [
-          0,
-          5,
+          1,
+          7,
           4
         ],
         [
           2,
+          4,
+          2
+        ],
+        [
           6,
-          4
-        ],
-        [
-          4,
-          4,
+          1,
           2
         ],
         [
+          6,
+          3,
+          2
+        ],
+        [
+          6,
           5,
-          7,
           2
         ],
         [
-          0,
+          7,
+          6,
+          2
+        ],
+        [
+          2,
           4,
           4
         ],
         [
-          0,
-          7,
+          10,
+          6,
           2
         ],
         [
-          7,
+          11,
+          2,
+          1
+        ],
+        [
+          10,
           0,
           2
         ]
@@ -882,51 +903,72 @@
       },
       "album": 1,
       "target": [
-        "bbbbbbbbb",
-        "boobbbppb",
-        "booonpppb",
-        "booynyppb",
-        "bbonnnpbb",
-        "booynyppb",
-        "booonpppb",
-        "boobbbppb",
-        "bbbbbbbbb"
+        "bbbbbbbbbbbb",
+        "bbbbnbbnbbbb",
+        "bbbbbnnbbbbb",
+        "bpppbnnbpppb",
+        "ppyppnnppypp",
+        "pppppnnppppp",
+        "bppppnnppppb",
+        "bbrrrnnrrrbb",
+        "brryrnnryrrb",
+        "brrrrnnrrrrb",
+        "bbrrbnnbrrbb",
+        "bbbbbbbbbbbb"
       ],
       "start": [
-        "......bb.",
-        ".rr..brr.",
-        ".rrrgrrr.",
-        ".ory.yrr.",
-        "..o...rb.",
-        ".ooy.yrrb",
-        ".roobrrr.",
-        ".ro...rr.",
-        "........."
+        "............",
+        "....n..r....",
+        ".....bb.....",
+        ".bbr.bb.ppp.",
+        "bbypp.bppypp",
+        "rbpppbbppppp",
+        ".ppppb.pppp.",
+        "..rrr..rrr..",
+        ".rryr..ry.r.",
+        ".rrrrb.rr.r.",
+        "..rr.bb.rr..",
+        "............"
       ],
       "solution": [
         [
-          0,
-          8,
-          4
-        ],
-        [
           1,
-          1,
+          7,
           2
         ],
         [
           1,
+          7,
+          4
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          4
+        ],
+        [
+          4,
+          5,
+          4
+        ],
+        [
+          5,
+          0,
+          4
+        ],
+        [
+          6,
           6,
           4
         ],
         [
-          3,
-          4,
-          4
-        ],
-        [
-          3,
-          4,
+          2,
+          5,
           2
         ],
         [
@@ -936,13 +978,18 @@
         ],
         [
           2,
-          4,
+          5,
           1
         ],
         [
           6,
-          1,
-          2
+          0,
+          4
+        ],
+        [
+          8,
+          9,
+          1
         ]
       ],
       "reserve": 2
@@ -1720,104 +1767,109 @@
       "album": 2,
       "target": [
         "oooooooooooooo",
-        "ooggggoggggooo",
-        "ogggggggggggoo",
-        "gggogggggogggo",
-        "gogoonnnoogogo",
-        "oooooonooooooo",
-        "oooooonooooooo",
-        "ooooooonoooyyo",
-        "ooooooonooyyyy",
-        "bbbyyyynyybbbb",
-        "bbyyyyyyyyybbb",
-        ".bbbb.bbbb.bbb",
+        "oooooooooooooo",
+        "ooogggoogggooo",
+        "oggggggngggggo",
+        "ggoooggnggooog",
+        "goooooonooooog",
+        "ooooooonoooooo",
+        "oooooooonooooo",
+        "oooooooonoooyy",
+        "oooooooonooyyy",
+        "bbbbyyyyyyybbb",
+        "bbbyyyyyyyyybb",
         "bbbbbbbbbbbbbb",
-        "bbb.bbbbb.bbbb"
+        "bb.bbbbbbb.bbb"
       ],
       "start": [
-        "rrrrrrrrrrr..r",
-        "rr..bbrbbbb...",
-        "r....bbbbbbb..",
-        "...rbbbbb.bbb.",
-        ".r.rryyy..b.b.",
-        "rrrr..y..y....",
-        "rrr...y..y....",
-        "rr.....r...yy.",
-        "rrr....r..yyyy",
-        "bbbyyyy.yybb..",
-        "bbyyyyyyyyy...",
-        ".bbbb.bbbb.b..",
-        "bbbbbbbbbbb...",
-        "bbb.bbbbb.b..."
+        "..............",
+        "..............",
+        "...bbb..bbb...",
+        ".bbbbbbybbbbb.",
+        "bb...bbybb...g",
+        "b......o.....g",
+        ".......y......",
+        "........b.....",
+        "........b...yy",
+        "........b..yyy",
+        "bbbbyyyyyyybbb",
+        "bbbyyyyyyyyyb.",
+        "bbbbbbbbbbbbbb",
+        "bb.bbbbbbb.bbb"
       ],
       "solution": [
         [
-          9,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          2,
+          8,
+          2
+        ],
+        [
+          3,
           7,
           1
         ],
         [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          10,
+          1
+        ],
+        [
+          6,
           7,
+          1
+        ],
+        [
+          3,
           7,
           4
         ],
         [
           0,
+          0,
+          2
+        ],
+        [
+          4,
+          2,
+          2
+        ],
+        [
+          4,
+          10,
+          2
+        ],
+        [
+          7,
+          8,
+          1
+        ],
+        [
+          7,
+          8,
+          2
+        ],
+        [
           11,
-          1
-        ],
-        [
-          0,
-          0,
-          2
-        ],
-        [
-          5,
-          4,
-          1
-        ],
-        [
-          3,
-          3,
-          2
-        ],
-        [
-          1,
-          2,
+          13,
           4
-        ],
-        [
-          4,
-          5,
-          4
-        ],
-        [
-          4,
-          5,
-          1
-        ],
-        [
-          1,
-          2,
-          2
-        ],
-        [
-          9,
-          12,
-          4
-        ],
-        [
-          7,
-          7,
-          2
-        ],
-        [
-          5,
-          9,
-          1
         ]
       ],
-      "reserve": 1
+      "reserve": 2
     },
     {
       "id": "heissluftballon",
@@ -2443,40 +2495,40 @@
       },
       "album": 4,
       "target": [
-        "bbb.bbb.bbbbbbbb",
-        "bbbb.b.bbbbbyyyb",
-        "bbbbb.bbbbbbyyyb",
-        "bbbbb.bbbbbbyyyb",
-        "bbbbb.bbbbbbbbbp",
-        "bbbbbpppppbbbbpp",
-        "bbbpppppppppbppb",
-        "bbppppppppppppbb",
-        "bppnppppppppppbb",
-        "bpppppppppppppbb",
-        "bbp.........pbbb",
-        "bbb.........bbbb",
-        "bbbbb.....bbbbbb",
+        "................",
+        ".yyy............",
+        ".yyy..b.b.......",
+        ".......b.....p.p",
+        ".......b.....ppp",
+        "....ppppppp...p.",
+        "..ppppppppppppp.",
+        ".ppnpppppppppp..",
+        ".pppppppppppp...",
+        ".p....pppppp....",
+        "bb.....ppppbbbbb",
         "bbbbbbbbbbbbbbbb",
-        ".bbb.bbb.bbb.bbb",
-        "bb.bbb.bbb.bbb.b"
+        "bbbb..bbbbbbbbbb",
+        "bbbbbbbbbb..bbbb",
+        "bbbbbbbbbbbbbbbb",
+        "bbbbbbbbbbbbbbbb"
       ],
       "start": [
-        "b.b.b.b.b....b..",
-        "b.bb.b.b....y.y.",
-        "b.b.b.bb....y.yb",
-        ".bbbb.bbb...y.y.",
-        "....b.bb....bb.r",
-        ".....rrrrr..b.rr",
-        "...rr.rrr.rr.rr.",
-        "..rrr.rrrrrrrr..",
-        ".rr.rrrrrrrrrr..",
-        ".rrrrrrrrrrrrr..",
-        "bbr.........rb..",
-        "bbb.........bbb.",
-        ".bbbb.....bbbbb.",
-        "bbbbbbbbbbbbbbbb",
-        ".bbb.bbb.bbb.bbb",
-        "bb.bbb.bbb.bbb.b"
+        "................",
+        ".yyy............",
+        ".yyy..b.b.......",
+        ".......b.....b.b",
+        ".......b.....bbb",
+        "....rrrrrbb...b.",
+        "..rrr..rr.bbbbb.",
+        ".br.r...rr.bbb..",
+        ".rrrrr.rr..bb...",
+        ".p....r.br.r....",
+        "bb.....r.p.bbbbb",
+        ".bbbbbbbbbbb.bbb",
+        "..bb..b.bbbbbb.b",
+        "...bbb...b..b...",
+        "..bbbb...bbbb..b",
+        "bb.bb....bbbbb.b"
       ],
       "solution": [
         [
@@ -2485,93 +2537,88 @@
           1
         ],
         [
-          6,
-          9,
+          7,
+          10,
           1
         ],
         [
+          5,
           4,
-          15,
           4
         ],
         [
-          0,
+          6,
           9,
           4
         ],
         [
           3,
+          13,
+          1
+        ],
+        [
+          12,
+          7,
+          4
+        ],
+        [
+          11,
           0,
           4
         ],
         [
-          6,
-          15,
-          4
-        ],
-        [
-          0,
-          1,
-          4
-        ],
-        [
-          0,
+          12,
           14,
           4
         ],
         [
-          1,
-          13,
-          2
+          9,
+          7,
+          1
         ],
         [
-          0,
-          5,
+          10,
+          8,
+          1
+        ],
+        [
+          9,
+          7,
           4
         ],
         [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          3,
+          1
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          3,
+          4
+        ],
+        [
+          9,
+          8,
+          1
+        ],
+        [
+          11,
+          12,
+          4
+        ],
+        [
+          15,
           2,
-          3,
-          4
-        ],
-        [
-          3,
-          15,
-          4
-        ],
-        [
-          4,
-          14,
-          4
-        ],
-        [
-          5,
-          13,
-          4
-        ],
-        [
-          6,
-          12,
-          4
-        ],
-        [
-          8,
-          3,
-          1
-        ],
-        [
-          8,
-          3,
-          2
-        ],
-        [
-          8,
-          3,
-          4
-        ],
-        [
-          12,
-          0,
           4
         ]
       ],
@@ -4607,154 +4654,131 @@
       },
       "album": 6,
       "target": [
-        "bbbbbbbbbbbbbbbbbbbb",
-        "bbbbbbbbbbbbbbbbybbb",
-        "bb..bbb.bbbbbbbyyybb",
-        "b...bb...bbbbbyyyyyb",
-        "bbbbbb...bbbbbbyyybb",
-        "bbbbb.....bbbb.bybbb",
-        "bbbbpppppppbb...bbbb",
-        "bbbbpppppppbbnnnbbbb",
-        "bbbpppppppppnnnnnbbb",
-        "bbpppppppppnnnnnnnbb",
-        "bgppgppppppnnnngnngb",
-        "ggggggppppnnnngggggg",
-        "ggggggpppnnnnngggggg",
-        "gggggggggggggggggggg",
-        "gggggggggggggggggggg",
-        "gggggggggggggggggggg",
-        "bbbbbbbbbbbbbbbbbbbb",
-        "bbb.bbbbb.bbbbb.bbbb",
-        "bbbbbbbbbbbbbbbbbbbb",
-        "bbbbbb.bbbbb.bbbbb.b"
+        "bbbbbbbbbbbbbbbb",
+        "bb..bbbbbbbbyyyb",
+        "b....bbbbbbbyyyb",
+        "bbbbbbbbbbbbyyyb",
+        "bbbbb.bbbbbbbbbb",
+        "bbbb...bbbbbbbbb",
+        "bbbpppppbbb.bbbb",
+        "bbpppppppb...bbb",
+        "bpppppppppnnnnbb",
+        "pppppppppppnnnnb",
+        "ppppppppppppnnnn",
+        "pppppppppppppnnn",
+        "pyppppppppppppyn",
+        "gggggggggggggggg",
+        "gggbbbbbbggggggg",
+        "gggbbbbbbggggggg"
       ],
       "start": [
-        "b.bbbb.bb....bbbbbbb",
-        "b.bb.b.bbb....bb.bbb",
-        "bb..bbb.bb....b...bb",
-        "b...bb...b...b.....b",
-        "bbbbbb...b...bb...bb",
-        "b..bb.....b.bb.b.bb.",
-        "....rrrrrrrbb...bbbb",
-        "b..br.rrr..bbyrrb.b.",
-        "bbbrr.rr....y.yrr.bb",
-        "bbrrr.rrr..y..rrrrbb",
-        "b.rr.rrrrrryy.y.rr.b",
-        "......rrrryyyy......",
-        "......rrryyyyy......",
-        "....................",
-        "....................",
-        "....................",
-        "bbbbbbbbbbbbbbbbbbbb",
-        ".bb.bbbbb.bbbbb.bbbb",
-        ".bbbbbbbbbbbbbbbb.bb",
-        "bbbbbb.bbbbb.bbbbb.b"
+        "bbbbbbb.....bbbb",
+        "bb..bbb....by.yb",
+        "b....bbbbbbb..yb",
+        "bbbbbbbbbbbby.yb",
+        "bbbbb.bbbbbbbbbb",
+        "bbbb...bbbbbbbbb",
+        "bbbrrrrrbbb.bbbb",
+        "bb..rrrr.b...bbb",
+        "br.rrr....yyyybb",
+        "rrrrr.....ryy.yb",
+        "rr.rrr.....ry.yg",
+        "r...r......rr.b.",
+        "ry.rr.....rrrr.y",
+        "bbbbbbbbbbb...bb",
+        "bbb......bb....b",
+        "bbb......bb....b"
       ],
       "solution": [
         [
-          8,
-          13,
-          2
-        ],
-        [
           7,
-          13,
+          8,
           1
         ],
         [
           10,
-          1,
-          2
-        ],
-        [
-          10,
-          1,
-          4
-        ],
-        [
-          7,
-          9,
+          2,
           1
         ],
         [
           6,
-          4,
+          3,
           4
         ],
         [
-          7,
+          13,
+          11,
+          4
+        ],
+        [
+          13,
+          0,
+          2
+        ],
+        [
+          14,
+          3,
+          4
+        ],
+        [
+          9,
+          13,
+          2
+        ],
+        [
+          8,
+          10,
+          4
+        ],
+        [
+          11,
           14,
           2
         ],
         [
-          7,
-          13,
-          4
+          8,
+          10,
+          1
         ],
         [
           0,
-          9,
+          7,
           4
         ],
         [
           1,
-          16,
+          13,
           2
         ],
         [
-          5,
-          1,
-          4
-        ],
-        [
           7,
-          5,
+          2,
           1
         ],
         [
           7,
-          5,
+          2,
           4
         ],
         [
-          0,
-          1,
+          11,
+          15,
+          2
+        ],
+        [
+          11,
+          15,
+          1
+        ],
+        [
+          11,
+          15,
           4
         ],
         [
-          0,
-          6,
-          4
-        ],
-        [
-          7,
-          17,
-          4
-        ],
-        [
-          17,
-          0,
-          4
-        ],
-        [
-          1,
-          4,
-          4
-        ],
-        [
-          5,
-          19,
-          4
-        ],
-        [
-          7,
-          19,
-          4
-        ],
-        [
-          18,
-          17,
-          4
+          12,
+          14,
+          2
         ]
       ],
       "reserve": 2
@@ -4927,158 +4951,130 @@
       },
       "album": 6,
       "target": [
-        "bbbbbbbbbbbbbbbbbbbb",
-        "bbbbbbbgggggggbbbyyb",
-        "bbbbbgggggggggggyyyy",
-        "bbbggggggggggggrgyyb",
-        "bbbggggggnngggggggbb",
-        "bbgrggggnnnngggggggb",
-        "bbggggnnnnnnnngggggb",
-        "bbggggrrrrrrrrgggggb",
-        "bbbgggrryyroorgggrbb",
-        "bbbgggrryyroorggggbb",
-        "bbbbbgrrrrroorggbbbb",
-        "bbbbbbbgnnnnggnnnbbb",
-        "bbbbbbbbnnnnbbnbnbbb",
-        "bbbbbbbbnnnnbbnnnbbb",
-        "bbbbbbbbnnnnbbnbnbbb",
-        "bbbbbbbbnnnnbbnnnbbb",
-        "bbbbbbbbnnnnbbnbnbbb",
-        "gggggggggggggggggggg",
-        "gggggggggggggggggggg",
-        "gggggggggggggggggggg"
+        "bbbbbbbggbbbbbbb",
+        "bb..bggggggbbyyy",
+        "bbb.ggggggggbyyy",
+        "bbbggggggggggbbb",
+        "bbbggrrrrrrggbbb",
+        "bbggrrrrrrrrggbb",
+        "bbgrrrrrrrrrrgbb",
+        "bbbgoyyooooogbbb",
+        "bbbgoyyoonnogbbb",
+        "bbbbooooonnobbbb",
+        "bbnnnnnnnnnnnnbb",
+        "bbbnnbbnnbbbbbbb",
+        "bbbnbbbnnbbbbbbb",
+        "bbbnnbbnnbbbbbbb",
+        "ggbnbbbnnbbbgbbg",
+        "gggggggggggggggg"
       ],
       "start": [
-        "....................",
-        ".......bbbbbbb...yy.",
-        ".....bbbbbbb.bbbyyyy",
-        "...bbbbbbbb....rbyy.",
-        "...bbbbbbpp.....bb..",
-        "..brbbbbprpp....bbb.",
-        "..bbbbppppprppbbbbb.",
-        "..bbbb........bbbbb.",
-        "...bbb..yy.oy.bbbr..",
-        "...bbbr.yyroy.yybb..",
-        ".....brrr.rooryy....",
-        ".......ynopryyrrr...",
-        "........oorr..rbr...",
-        "........ooor..orr...",
-        "........oooo..r.r...",
-        "........oooo..rrr...",
-        "........oooo..rbr...",
-        "yyyyyyyyyyyyyy.yyyyy",
-        "yyyyyyyyyyyyyy.yyyyy",
-        "yyyyyyyyyyyyyy.yyyyy"
+        "bbbbbbbyy.......",
+        "bb..byyyyyy..yyy",
+        "bbb.yyyyyyyy.yyy",
+        "bbbyyyyyyyyyy...",
+        "bbbyy......yy...",
+        ".byy.......ryy..",
+        "..yr........ry..",
+        ".bbyryyrrrrry...",
+        "bbbyry.r.bbry...",
+        "b.bbrrr..bbr....",
+        "bbyy.ggbbbbbbb..",
+        "bbbyy..bb.......",
+        "bbby...bb.......",
+        "bbbyy..bb.......",
+        "..bybbbgb...y..y",
+        "........yyyyyyyy"
       ],
       "solution": [
         [
-          2,
-          12,
-          4
-        ],
-        [
-          1,
-          7,
+          8,
+          9,
           2
-        ],
-        [
-          0,
-          0,
-          4
-        ],
-        [
-          17,
-          14,
-          2
-        ],
-        [
-          17,
-          0,
-          4
         ],
         [
           3,
-          19,
+          13,
           4
         ],
         [
-          11,
-          9,
-          4
-        ],
-        [
-          11,
-          14,
-          2
-        ],
-        [
-          11,
-          14,
-          4
-        ],
-        [
-          6,
-          11,
-          4
-        ],
-        [
+          0,
           7,
-          6,
-          1
-        ],
-        [
-          5,
-          9,
           4
         ],
         [
-          4,
-          9,
-          2
-        ],
-        [
-          12,
-          12,
-          4
-        ],
-        [
-          11,
-          11,
-          4
-        ],
-        [
-          11,
           10,
+          4,
           2
         ],
         [
-          9,
-          14,
+          10,
+          2,
           4
         ],
         [
           8,
-          12,
-          1
-        ],
-        [
-          11,
-          12,
-          4
-        ],
-        [
-          10,
           9,
           1
         ],
         [
-          11,
+          8,
+          8,
+          1
+        ],
+        [
           7,
-          4
+          4,
+          2
+        ],
+        [
+          4,
+          5,
+          1
         ],
         [
           14,
-          15,
+          0,
+          2
+        ],
+        [
+          14,
+          0,
+          4
+        ],
+        [
+          0,
+          9,
+          4
+        ],
+        [
+          11,
+          5,
+          4
+        ],
+        [
+          5,
+          0,
+          4
+        ],
+        [
+          7,
+          3,
+          4
+        ],
+        [
+          7,
+          12,
+          4
+        ],
+        [
+          8,
+          6,
+          2
+        ],
+        [
+          9,
+          1,
           4
         ]
       ],
@@ -5549,68 +5545,88 @@
       },
       "album": 7,
       "target": [
-        "gggggggggggg",
-        "gggg..rrgggg",
-        "gggrrgg..ggg",
-        "gg..gggggrgg",
-        "ggrrggggg.gg",
-        "gg..ggggggrr",
+        "gggggggggygg",
+        "ggggr..rgggg",
+        "gggr..rr.ggg",
+        "ggr..gg..rgg",
+        "gg..ggggrrgg",
+        "gg.rggggr.gg",
         "ggrrgggggggg",
+        "ggr.gggggggg",
         "gg..gggggggg",
-        "ggrrgggggggg",
-        "gg..gggggggg",
+        "gg.rgggygggg",
         "ggrrgggggggg",
         "gggggggggggg"
       ],
       "start": [
-        "bbbbbbbbb...",
-        "bbbb..rrbb..",
-        "bbbrrbb..b.b",
-        "bb..bbbbbrbb",
-        "bbrrbbbbb.bb",
-        "bb..b.bbbb..",
-        "bbrrb.bbbbbb",
-        "bb..bbb.bbbb",
-        "bbrrbbbbbbbb",
-        ".b..bbbb.bbb",
-        "..rrbb....bb",
-        "....b.....bb"
+        "bb..bbbgg.gg",
+        "b.b.r..rgggg",
+        "...r..rr.ggg",
+        "b.r..bb..rbg",
+        "bb..bb.brrbb",
+        "bb.rb...r.bb",
+        "gbrrb....bbb",
+        "yyr.b....bbb",
+        "yy..b....bbb",
+        "yy.rbb.ybbbb",
+        "yyrrg.bbbbb.",
+        "y.yygbbbbgb."
       ],
       "solution": [
         [
-          0,
-          9,
+          4,
+          6,
           4
         ],
         [
-          5,
-          5,
-          4
-        ],
-        [
-          5,
           10,
-          1
-        ],
-        [
-          7,
-          7,
+          11,
           4
         ],
         [
-          9,
+          3,
+          5,
+          2
+        ],
+        [
+          1,
+          1,
+          4
+        ],
+        [
           0,
-          4
-        ],
-        [
-          9,
-          8,
+          2,
           4
         ],
         [
           0,
           0,
           2
+        ],
+        [
+          11,
+          1,
+          2
+        ],
+        [
+          7,
+          0,
+          4
+        ],
+        [
+          0,
+          9,
+          2
+        ],
+        [
+          10,
+          5,
+          2
+        ],
+        [
+          10,
+          5,
+          4
         ]
       ],
       "reserve": 2
@@ -5623,29 +5639,29 @@
       },
       "album": 7,
       "target": [
-        "bbbbbbbbbbbb",
+        "bb.bbbbbbbbb",
         "bbbbbbbbb..b",
-        "bbbbbbbbr..b",
-        "bbbbbbbrrbbb",
-        "bbbbbbrrrbbb",
-        "bbbbbrrrrbbb",
-        "bbbbrrrrrbbb",
-        "bbbrrrrrrrbb",
-        "bbrrrrrrrrbb",
+        "bbbbbrrrr..b",
+        "b.bbrrrrrrbb",
+        "bbbrrrrrrbbb",
+        "bbbrrrrrbb.b",
+        "bbrrrrrrbbbb",
+        "brrrrrrrrbbb",
+        "brrrrrrrrrbb",
         "b..........b",
         "b..........b",
         "bbbbbbbbbbbb"
       ],
       "start": [
-        "...b.b.b.bb.",
-        "....b...b..b",
-        "........r..b",
-        ".......r.bb.",
-        "......rrrb..",
-        ".....r..rb..",
-        "b...r...rb..",
-        ".b.r.r..rr..",
-        "bbrrrrrrrrb.",
+        ".b.bb..b.bbb",
+        "b.bb.b.bb..b",
+        ".bb..rr.r..b",
+        "b.bbrr...rb.",
+        "bbbrr....bb.",
+        ".bb.rr..bb.b",
+        "..r.r.rr.bb.",
+        ".rr.r.rrr.b.",
+        ".rrrrrrrrrb.",
         "b..........b",
         "b..........b",
         ".bbbbbbbbbb."
@@ -5658,22 +5674,32 @@
         ],
         [
           0,
+          5,
+          4
+        ],
+        [
+          0,
+          8,
+          4
+        ],
+        [
+          1,
+          1,
+          4
+        ],
+        [
+          1,
           4,
           4
         ],
         [
+          2,
           0,
-          8,
           4
         ],
         [
-          0,
-          11,
-          4
-        ],
-        [
-          3,
-          8,
+          2,
+          7,
           1
         ],
         [
@@ -5683,18 +5709,33 @@
         ],
         [
           5,
-          6,
-          1
-        ],
-        [
-          7,
           0,
           4
         ],
         [
-          7,
-          4,
+          5,
+          3,
           1
+        ],
+        [
+          6,
+          5,
+          1
+        ],
+        [
+          6,
+          8,
+          4
+        ],
+        [
+          6,
+          11,
+          4
+        ],
+        [
+          7,
+          9,
+          4
         ],
         [
           11,
@@ -6088,78 +6129,78 @@
       },
       "album": 7,
       "target": [
+        "bnbnbbbbnbnb",
+        "bnnnbbbbnnnb",
         "bbnbbbbbbnbb",
-        "bbnbnbbnbnbb",
-        "bbbnnbbnnbbb",
-        "bbbbnnnnbbbb",
-        "bbbnnnnnnbbb",
-        "bbbn.nn.nbbb",
-        "bbbnnnnnnbbb",
-        "bbbbnnnnbbbb",
-        "bbbbnnnnbbbb",
-        "bbbbbnnbbbbb",
-        "bbbbbrrbbbbb",
+        "bbnnnnnnnnbb",
+        "bnnnnnnnnnnb",
+        "bbn.nnnn.nbb",
+        "bbnnnnnnnnbb",
+        "bbbnooooonbb",
+        "bbbnoorroobb",
+        "bbbbnooonbbb",
+        "bbbbbnnnbbbb",
         "bbbbbbbbbbbb"
       ],
       "start": [
-        "..n......n..",
-        "..n.n..y.n..",
-        "...nn..yy...",
-        "....ryyy....",
-        "...rrrbyy...",
-        "...r.bb.y...",
-        "...rrb.br...",
-        "....b..b....",
-        "....bb.b....",
-        ".....bb.....",
-        ".....rr.....",
+        ".g.g....gbg.",
+        ".ggg....ggg.",
+        "..g......g..",
+        "..gbbbbbbb..",
+        ".gbbbbbbbgg.",
+        "..g.bbbb.g..",
+        "..gbbbbbbb..",
+        "...gyyyyyg..",
+        "...gyyrryy..",
+        "....gyyyn...",
+        ".....rrr....",
         "............"
       ],
       "solution": [
         [
-          6,
-          6,
-          4
-        ],
-        [
-          4,
-          6,
-          1
-        ],
-        [
           0,
-          0,
+          2,
           4
         ],
         [
           3,
-          4,
-          4
-        ],
-        [
-          6,
-          8,
-          4
-        ],
-        [
           3,
-          4,
           2
         ],
         [
           0,
-          3,
+          0,
           4
         ],
         [
+          0,
           1,
-          7,
           1
         ],
         [
-          1,
-          7,
+          0,
+          4,
           4
+        ],
+        [
+          7,
+          4,
+          1
+        ],
+        [
+          9,
+          4,
+          1
+        ],
+        [
+          10,
+          5,
+          4
+        ],
+        [
+          10,
+          5,
+          2
         ]
       ],
       "reserve": 2
@@ -6553,83 +6594,88 @@
       },
       "album": 7,
       "target": [
-        "nnnnnnnnnnnn",
-        "nnnnnoonnnnn",
-        "nnnnoyyonnnn",
-        "nnnnoyyonnnn",
-        "nnnnnyynnnnn",
-        "nnnnnbnnnnnn",
-        "nnnrrrrrrnnn",
-        "nnnrrrrrrnnn",
-        "nnnrrrrrrnnn",
-        "nnnrrrrrrnnn",
-        "nngggggggggn",
-        "nnnnnnnnnnnn"
+        "bbbbbbbbbbbb",
+        "bybbboybbbbb",
+        "bbbbbyobbbbb",
+        "bbbbboybbbyb",
+        "bbbbbnnbbbbb",
+        "bbbbrrrrbbbb",
+        "bbbbr.rrbbyb",
+        "bybbr.rrbbbb",
+        "bbbbr.rrbbbb",
+        "bbgbrrrrbgbb",
+        "bbggrrrrggbb",
+        "bggggggggggb"
       ],
       "start": [
-        "..bbgggyg...",
-        ".bbbgooy....",
-        "bbbboy.o....",
-        "bbbgoyyo....",
-        "bbbbgy.yy...",
-        "bbbbgbyyy..y",
-        "bbb......yyy",
-        ".bg......yy.",
-        ".gg......y..",
-        "..g......y..",
-        "..bbbbbbbbb.",
-        "............"
+        "............",
+        ".y...ry.....",
+        ".....yr.....",
+        ".....ry...y.",
+        ".....bb.....",
+        "....rrrr....",
+        "....r.rr..y.",
+        ".y..r.rr....",
+        "....r.rr....",
+        "..b.rrrr.b..",
+        "..bbr.rrbb..",
+        ".b.b.b...bb."
       ],
       "solution": [
         [
-          7,
-          0,
+          1,
+          5,
           2
         ],
         [
-          0,
-          9,
-          2
-        ],
-        [
-          0,
-          7,
-          4
-        ],
-        [
-          0,
-          0,
-          4
-        ],
-        [
-          0,
-          0,
-          2
-        ],
-        [
-          0,
-          0,
-          1
-        ],
-        [
+          2,
           6,
+          2
+        ],
+        [
           3,
-          1
-        ],
-        [
-          10,
-          2,
-          2
-        ],
-        [
-          2,
-          6,
+          5,
           2
         ],
         [
           4,
-          6,
+          5,
+          1
+        ],
+        [
+          4,
+          5,
           2
+        ],
+        [
+          10,
+          5,
+          1
+        ],
+        [
+          11,
+          2,
+          4
+        ],
+        [
+          11,
+          4,
+          4
+        ],
+        [
+          11,
+          6,
+          4
+        ],
+        [
+          9,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          4
         ]
       ],
       "reserve": 2
@@ -7137,98 +7183,83 @@
       },
       "album": 7,
       "target": [
-        "............",
-        "....bbbb....",
-        "...b.bbbb...",
-        "..bbbgbb.b..",
-        "..bb.ggg.b..",
-        "..bbgggggb..",
-        "..bbbbnbbb..",
-        "...b.....b..",
-        "....bbbb....",
-        "...nnnnnn...",
-        "..nnnnnnnn..",
-        "............"
+        "yppppppppppy",
+        "ppppbb.bpppp",
+        "ppb.b.bbbbpp",
+        "ppbbbygb.bpp",
+        "pbbbggggb.bp",
+        "pb.bggggbbbp",
+        "pbbggggggbbp",
+        "ppbbbnnbbbpp",
+        "pp........pp",
+        "ppnyyyyyynpp",
+        "ppnnnnnnnnpp",
+        "pppppppppppy"
       ],
       "start": [
-        "............",
-        "....bbbb....",
-        "...b.bb.b...",
-        "..bbbybb.b..",
-        "..bb.y.y.b..",
-        "..bbyy.yyb..",
-        "..bbbbrbbb..",
-        "...b.....b..",
-        "....bbbb....",
-        "...y.pr.r...",
-        "..yyrpbrrr..",
-        "............"
+        "y..rrrrrrrr.",
+        "...rbb.brrrr",
+        "..b.b.bbbbrr",
+        "..bbbygb.brr",
+        ".bbbggggb.br",
+        ".b.byg.gbbbr",
+        ".bbgg..ggbbr",
+        "..bbbnnbbbrr",
+        ".r........rr",
+        "rrbyyyyyybrr",
+        "rrbbb...b.rr",
+        "rrrrrrrrrrry"
       ],
       "solution": [
         [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          11,
+          2
+        ],
+        [
+          5,
           4,
+          4
+        ],
+        [
+          5,
           6,
           2
         ],
         [
-          3,
           5,
-          4
-        ],
-        [
-          9,
-          7,
-          1
-        ],
-        [
-          9,
           6,
           4
         ],
         [
           10,
-          6,
-          1
-        ],
-        [
-          9,
           5,
-          2
-        ],
-        [
-          9,
-          4,
-          2
-        ],
-        [
-          9,
-          3,
-          1
-        ],
-        [
-          10,
-          4,
-          2
-        ],
-        [
-          9,
-          3,
           4
         ],
         [
+          10,
+          9,
+          4
+        ],
+        [
+          9,
           2,
-          7,
-          4
-        ],
-        [
-          6,
-          6,
           2
         ],
         [
-          6,
-          6,
-          4
+          9,
+          2,
+          1
         ]
       ],
       "reserve": 2
@@ -7731,58 +7762,73 @@
       },
       "album": 8,
       "target": [
-        "pppppppppppp",
-        "pppppppppppp",
-        "pppppbbppppp",
+        "pypppppppppp",
+        "ppppppppppyp",
+        "pppp.bbbpppp",
+        "ypppbbbbpppp",
         "ppppbbbbpppp",
-        "pppbbbbbbppp",
-        "ppnnnnnnnnpp",
-        "pnnynnynnynp",
-        "ppnnnnnnnnpp",
-        "ppppyyyypppp",
-        "pppyyyyyyppp",
-        "ppyyyyyyyypp",
-        "pppppppppppp"
+        "poooooooooop",
+        "ooyooyyooyoo",
+        "ppoooooooopp",
+        "ppppygyypppp",
+        "ppppyggypppp",
+        "yppyyggyyppp",
+        "ppyyyyyyyyyp"
       ],
       "start": [
-        "bbbbbbbbbbbb",
-        "bbbbbbbbbbbb",
-        "bbbbb..bbbbb",
-        "bbbb....bbbb",
-        "bbb......bbb",
-        "bbyyyyyyygbb",
-        ".gg.yy.yg.g.",
-        ".byyyyyyyg..",
-        "bbbb....bb..",
-        "bbb......b..",
-        "bb........bb",
-        "bbbbbbbbbbbb"
+        "pyprrrrrrppp",
+        "ppprrrrrrpyp",
+        "pppp.bbbpppp",
+        "ypppbbbbppp.",
+        "ppppbbbbppp.",
+        "p....rr...rb",
+        "..y.ryyr.yrr",
+        "bbrrrrrrrrbb",
+        "bbbb.y..b.bb",
+        "bbbb.yy.b.bb",
+        "ybb..yy..bbb",
+        "bb.........b"
       ],
       "solution": [
         [
-          6,
+          0,
+          3,
+          4
+        ],
+        [
+          3,
           11,
           4
         ],
         [
-          6,
-          0,
-          4
-        ],
-        [
-          0,
-          0,
+          3,
+          11,
           1
         ],
         [
           5,
-          2,
-          4
+          1,
+          1
         ],
         [
           5,
-          2,
+          7,
           1
+        ],
+        [
+          5,
+          1,
+          2
+        ],
+        [
+          7,
+          0,
+          1
+        ],
+        [
+          8,
+          5,
+          4
         ],
         [
           8,
@@ -7790,27 +7836,12 @@
           2
         ],
         [
-          2,
-          5,
+          8,
+          9,
           4
         ],
         [
-          6,
-          3,
-          2
-        ],
-        [
-          6,
-          6,
-          2
-        ],
-        [
-          6,
-          9,
-          2
-        ],
-        [
-          6,
+          7,
           10,
           1
         ]
@@ -8122,88 +8153,98 @@
       },
       "album": 8,
       "target": [
-        "............",
-        ".....rr.....",
-        ".....nn.....",
-        "..nnnnnnnn..",
-        "..nbbnnbbn..",
-        "..nnnnnnnn..",
-        "..nnyyyynn..",
-        ".....nn.....",
-        ".nnnnnnnnnn.",
-        ".nnrnbbnrnn.",
-        ".nnnnnnnnnn.",
-        "............"
+        "ppppprrppppp",
+        "pppppnnppppp",
+        "ppbbbbbbbbpp",
+        "ppb......bpp",
+        "prb.y..y.brp",
+        "ppb..rr..bpp",
+        "ppbbbbbbbbpp",
+        "ppbbbbbbbbpp",
+        "bbb......bbb",
+        "bpb.ryg..bpb",
+        "ppbbbbbbbbpp",
+        "ppnnppppnnpp"
       ],
       "start": [
-        "............",
-        ".....rr.....",
-        ".....bg.....",
-        "..gggbbbbb..",
-        "..g..bb..b..",
-        "..gggbbbbb..",
-        "..ggy.yybb..",
-        ".....pp.....",
-        ".gybbbpygbg.",
-        ".yyry..yrbb.",
-        ".yyyyyyyybb.",
-        "............"
+        "rrrpp..rrr..",
+        ".rrrpnnrrr..",
+        ".rbbbbbbbbrr",
+        ".rb......brr",
+        "r.b.y..y.b.r",
+        "rrb..rr..brr",
+        ".rbbbbbbbbrr",
+        "..bbbbbbbbrr",
+        "bbb......bbb",
+        "bpb.ryg..brb",
+        "ppbbbbbbbbr.",
+        "ppnnr...ppr."
       ],
       "solution": [
         [
-          2,
-          5,
-          2
+          0,
+          10,
+          1
         ],
         [
-          2,
+          0,
+          7,
+          4
+        ],
+        [
+          0,
           5,
           1
         ],
         [
-          8,
-          2,
+          1,
+          0,
+          1
+        ],
+        [
+          4,
+          10,
+          1
+        ],
+        [
+          6,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
           4
         ],
         [
-          8,
-          9,
-          2
-        ],
-        [
-          8,
-          3,
-          2
-        ],
-        [
-          8,
+          4,
           1,
           1
         ],
         [
-          7,
+          10,
+          11,
+          1
+        ],
+        [
+          11,
           5,
+          1
+        ],
+        [
+          11,
+          8,
           2
-        ],
-        [
-          4,
-          3,
-          4
-        ],
-        [
-          4,
-          7,
-          4
         ],
         [
           9,
-          5,
+          10,
           4
         ],
         [
-          6,
-          5,
-          2
+          11,
+          4,
+          4
         ]
       ],
       "reserve": 2
@@ -8311,31 +8352,31 @@
       "album": 8,
       "target": [
         "bbbbbbbbbbbb",
-        "bbbbbbbbybbb",
-        "bbbbbbbybbbb",
-        "bbbbp.....bb",
-        "bbbpp......b",
-        "bbppp.n.....",
-        "bbpp.......b",
-        "bpp...bbbbbb",
-        "bpp...bbbbbb",
-        "bbb...bbbbbb",
-        "bbb...bbbbbb",
-        "bbbbbbbbbbbb"
+        "bbbybbbbbbbb",
+        "bbbby.bbbbbb",
+        "bbbb.y.rbbbb",
+        "bbb....orbbb",
+        "bb..n..yobbb",
+        "b......gyobb",
+        ".n......gybb",
+        "b...r....pgb",
+        "bb........pb",
+        "bbbb.......p",
+        "bbbb........"
       ],
       "start": [
-        "..........bb",
-        "........ybb.",
-        ".....bbybbb.",
-        "...br.....b.",
-        "...rr......b",
-        "..r.r.b.....",
-        "..rr.......b",
-        "brr...bbbbbb",
-        "brr...b.b...",
-        "..b...bb....",
-        "b.b...bb....",
-        ".b.bbbb....."
+        ".....b......",
+        "...ybb......",
+        "..bby.b.....",
+        ".bbb.y.r....",
+        "bbb....or...",
+        "bb..r..yo...",
+        "b......b.o.b",
+        ".o......b.b.",
+        "b...r....rg.",
+        "bb........r.",
+        "bbbb.......p",
+        "bbbb........"
       ],
       "solution": [
         [
@@ -8344,33 +8385,48 @@
           4
         ],
         [
-          1,
-          11,
+          0,
+          6,
           4
         ],
         [
           5,
-          3,
-          1
+          4,
+          2
         ],
         [
-          3,
+          5,
           4,
           4
         ],
         [
-          5,
           6,
-          1
-        ],
-        [
-          5,
-          6,
+          7,
           2
         ],
         [
+          6,
           8,
+          2
+        ],
+        [
           7,
+          1,
+          4
+        ],
+        [
+          7,
+          8,
+          2
+        ],
+        [
+          7,
+          9,
+          2
+        ],
+        [
+          7,
+          11,
           4
         ],
         [
@@ -8380,17 +8436,7 @@
         ],
         [
           9,
-          0,
-          4
-        ],
-        [
-          11,
-          0,
-          4
-        ],
-        [
-          11,
-          2,
+          10,
           4
         ]
       ],
@@ -8582,92 +8628,92 @@
       },
       "album": 8,
       "target": [
-        "............",
-        "....nnnn....",
-        "....nnnn....",
-        ".....bb.....",
-        ".....bb.....",
-        "....bbbb....",
-        "...bbbbbb...",
-        "..pppppppp..",
-        "..pp.ppppp..",
-        "..pppppp.p..",
-        "...pppppp...",
-        "............"
+        "bbbbbnnbbbbb",
+        "bybbbnnbbbbb",
+        "bbbbb..bbybb",
+        "bbbbb..bbbbb",
+        "bbbbb..bbbyb",
+        "bbb......bbb",
+        "bbb......bbb",
+        "bbggggg.ggbb",
+        "bbg.ggggggbb",
+        "bbbggg.ggbbb",
+        "bbbggggggbbb",
+        "nnnnnnnnnnnn"
       ],
       "start": [
-        "............",
-        "....bbyb....",
-        "....b..y....",
-        ".....bb.....",
-        ".....bb.....",
-        "....b.bb....",
-        "...b.bbbb...",
-        "..r.r...rr..",
-        "..rr.r.rrr..",
-        "..rrr.rr.r..",
-        "...rrrrrr...",
-        "............"
+        "bbb.bgybbb..",
+        "by...yybbb..",
+        "bbb.b..bb.b.",
+        "bbbbb..bbbbb",
+        "..bbb..bbbyb",
+        "..b......bbb",
+        "..b......bbb",
+        "..gggyy.yybb",
+        "..g.yyyyyy..",
+        "...yyy.yyb..",
+        "...byyyyy...",
+        "rrrrrrr.rrrr"
       ],
       "solution": [
         [
-          7,
-          5,
-          1
-        ],
-        [
-          7,
+          0,
           3,
-          1
-        ],
-        [
-          7,
-          2,
           4
         ],
         [
-          2,
-          5,
-          2
-        ],
-        [
-          1,
+          0,
           6,
           4
         ],
         [
-          1,
-          4,
+          0,
+          5,
+          1
+        ],
+        [
+          0,
+          10,
+          4
+        ],
+        [
+          2,
+          9,
           2
         ],
         [
-          1,
           7,
+          5,
+          4
+        ],
+        [
+          8,
+          10,
+          4
+        ],
+        [
+          10,
+          3,
           2
         ],
         [
-          1,
           4,
-          1
-        ],
-        [
-          5,
-          5,
+          0,
           4
         ],
         [
-          6,
-          4,
-          4
-        ],
-        [
-          9,
-          5,
+          11,
+          7,
           1
         ],
         [
-          9,
-          5,
+          11,
+          0,
+          2
+        ],
+        [
+          11,
+          0,
           4
         ]
       ],
@@ -9329,82 +9375,87 @@
       },
       "album": 8,
       "target": [
-        "pppppppppppp",
-        "ppppbbbbpppp",
-        "pppbb.bbbppp",
-        "ppbb.bbpbbpp",
-        "ppbbbbppbbpp",
-        "ppbbbppbbbpp",
+        "ypppppppppyp",
         "pppbbbbbbppp",
-        "ppppbbbbpppp",
-        "pppnnnnnnppp",
-        "ppnnnnnnnnpp",
-        "pppppppppppp",
+        "ppbb..bbbbpp",
+        "pbb.bbbbbbbp",
+        "pb.bb.g.bbbp",
+        "pbbb.ggg.bbp",
+        "pbbbb.g.bbbp",
+        "ppbbbbbbbbpp",
+        "pppbbbbbbppy",
+        "ppoyyyyyyopp",
+        "pnnnnnnnnnnp",
         "pppppppppppp"
       ],
       "start": [
-        "r.rrrrrr....",
-        "...rbbbbp...",
-        "...bb.bbb...",
-        "..bb.bbrbb..",
-        "r.bbbbrrbbrr",
-        "rrbbbrrbbbrr",
-        "rr.bbbbbbrrr",
-        "r...bbbbrrr.",
-        "r..y....yr..",
-        "rry......y..",
-        "rrrrrrrrr...",
-        "rrrrrrrrr..."
+        "y.....rrrryr",
+        "r..bbbbbbrrr",
+        "r.bb..bbbbr.",
+        "rbb.bbbbbbb.",
+        "rb.bb.y.bbbr",
+        "rbbb.yyg.bbr",
+        ".bbbb.y.bbbr",
+        "..bbbbbbbbrr",
+        "...bbbbbbrr.",
+        "..o......orr",
+        ".bbbbbbbbbbr",
+        "..rr.rrr...r"
       ],
       "solution": [
-        [
-          0,
-          8,
-          1
-        ],
-        [
-          7,
-          11,
-          1
-        ],
         [
           0,
           1,
           1
         ],
         [
-          0,
-          0,
+          2,
+          11,
+          1
+        ],
+        [
+          4,
+          6,
           4
         ],
         [
+          6,
+          0,
+          1
+        ],
+        [
           8,
-          4,
+          11,
           2
         ],
         [
-          8,
+          9,
           3,
+          2
+        ],
+        [
+          10,
+          1,
           1
         ],
         [
-          8,
-          3,
-          4
+          10,
+          1,
+          2
         ],
         [
-          6,
-          2,
+          11,
+          4,
           1
         ],
         [
-          6,
-          2,
-          4
+          11,
+          8,
+          1
         ],
         [
-          3,
-          7,
+          0,
+          1,
           4
         ]
       ],
@@ -9418,93 +9469,88 @@
       },
       "album": 8,
       "target": [
-        "nnnnnnnnnnnn",
-        "nnnnnnnnnynn",
-        "nbbbnnnnnnnn",
-        "nbbbnnnnnnnn",
-        "nbbb..nnbbbn",
-        "nnnn..nnbbbn",
-        "nnnn....bbbn",
-        "nbbbnn..nnnn",
-        "nbbbnn..nnnn",
-        "nbbbnnnnnnyn",
-        "nnnnnnnnnnnn",
-        "nnynnnnnnnnn"
+        "ppyppppppppp",
+        "pppppp.ppppp",
+        "ppppppnppppy",
+        "ppppoooopppp",
+        "bbbnoyyonbbb",
+        "bbbnoooonbbb",
+        "bbbnoyyonbbb",
+        "bbbnoooonbbb",
+        "ppppoooopppp",
+        "pppppppppypp",
+        "pypppppppppp",
+        "pppppppppppp"
       ],
       "start": [
-        "......gggg..",
-        ".......ggygy",
-        "ybbb..yggggy",
-        "ybbbyyyggggg",
-        "ybbb..ggb..g",
-        "yyyy..gg...y",
-        "yyyy....b.by",
-        "y.bboo..gggg",
-        "y.bbog..gggg",
-        "y..bogggggyg",
-        "rrrrgggggggg",
-        "rryrrggggggg"
+        "..yrrrrrrrrr",
+        "...rrr.rrrrr",
+        "..rrrrnrrrry",
+        ".rrroooorrrr",
+        "b..yoyyo.bbb",
+        "...yoooo.bbb",
+        "...goyyo.bbb",
+        "...goooogbbb",
+        "rrrroooorrrr",
+        "rrrrrrrrr.rr",
+        "r.rrrrrrrrrr",
+        "rrrrrrrrrrrr"
       ],
       "solution": [
         [
           0,
           0,
-          2
-        ],
-        [
-          0,
-          0,
-          4
-        ],
-        [
-          5,
-          11,
-          4
-        ],
-        [
-          0,
-          0,
           1
         ],
         [
-          10,
           0,
-          2
-        ],
-        [
-          10,
           0,
           4
         ],
         [
           4,
-          9,
-          4
-        ],
-        [
-          7,
           1,
           4
         ],
         [
-          7,
           4,
+          3,
           4
         ],
         [
-          0,
-          10,
-          2
-        ],
-        [
-          0,
-          10,
+          4,
+          3,
           1
         ],
         [
-          0,
-          10,
+          4,
+          8,
+          2
+        ],
+        [
+          4,
+          8,
           4
+        ],
+        [
+          4,
+          8,
+          1
+        ],
+        [
+          8,
+          0,
+          4
+        ],
+        [
+          9,
+          9,
+          2
+        ],
+        [
+          10,
+          1,
+          2
         ]
       ],
       "reserve": 2
@@ -9690,78 +9736,93 @@
       },
       "album": 8,
       "target": [
-        "............",
-        "..pppppppp..",
-        "..pppppppp..",
-        "..pppyyppp..",
-        "..ppyyyypp..",
-        "..pppyyppp..",
-        "..pppppppp..",
-        "..pppppppp..",
-        "..pp......p.",
-        "..pppppppp..",
-        "............",
-        "............"
+        "bbbbbbbbbbyb",
+        "bybbbbbbbbbb",
+        "bbnpppppppbb",
+        "bbnppppppp.b",
+        "bbnpppyppp.b",
+        "bbnppyyypp.b",
+        "bbnpyyyyyp.b",
+        "bbnppyyypp.b",
+        "bbnppypypp.b",
+        "bbnppppppp.b",
+        "bbn.......rb",
+        "bbbbbbbbbbyb"
       ],
       "start": [
-        "............",
-        "..rrrrrrrr..",
-        "..rrr.rrrr..",
-        "..r.ry.r.r..",
-        "..r.y.y.rr..",
-        "..rrr..rrr..",
-        "..rrrrr.rr..",
-        "..rrrrrrrr..",
-        "..rr......r.",
-        "..rrrrrrrr..",
-        "............",
-        "............"
+        "..bb....bby.",
+        ".ybb....bb..",
+        "..y.rrrrrrb.",
+        "..y.rrr.rr.b",
+        "..y.rr.rrr.b",
+        "..yrr...rr.b",
+        ".byr.....r.b",
+        ".b.rr...rr.b",
+        "bb.rr.r.rr.b",
+        "bbyrrrrrrr.b",
+        ".by.......rb",
+        "..bbbbbbbb.b"
       ],
       "solution": [
         [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          4,
+          4
+        ],
+        [
+          0,
+          11,
+          4
+        ],
+        [
           2,
-          5,
-          1
-        ],
-        [
-          3,
           3,
           1
         ],
         [
           3,
-          6,
-          2
-        ],
-        [
-          3,
-          8,
-          1
-        ],
-        [
-          4,
-          5,
-          2
-        ],
-        [
-          4,
-          7,
-          2
-        ],
-        [
-          6,
           7,
           1
         ],
         [
-          1,
+          2,
+          3,
+          4
+        ],
+        [
+          4,
+          6,
+          2
+        ],
+        [
+          7,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          2,
           2,
           4
         ],
         [
-          8,
           10,
+          0,
           4
+        ],
+        [
+          11,
+          10,
+          2
         ]
       ],
       "reserve": 2
@@ -9774,93 +9835,83 @@
       },
       "album": 8,
       "target": [
-        "bbbbbbbbbbbb",
-        "bbbbbbbbyyyb",
-        "bbbbbbbyyyyb",
-        "bbbbnbbnbyyb",
-        "nbbbnnnnbbbn",
-        "nnbnnnnnnbnn",
-        "nnnnn.nn.nnn",
-        "nnnnnnnnnnnn",
-        "bnnbnnnnbnnb",
-        "bbbbbnnbbbbb",
-        "bbbbbbbbbbbb",
-        "bbbbbbbbbbbb"
+        "yppppppppppp",
+        "pppppyyppppp",
+        "pppyyyyyyppp",
+        "ppyyyyyyyypp",
+        "nnynyyyynynn",
+        "nnnnnyynnnnn",
+        "pnnnnnnnnnnp",
+        "ppnnrnnrnnpp",
+        "pppnynnynppp",
+        "pppppyyppppp",
+        "pppppppppppp",
+        "pypppppppppp"
       ],
       "start": [
-        ".b......bbb.",
-        ".b......yyy.",
-        "bbb....yy.y.",
-        "b.b.y..b.yyb",
-        "ybbbyybb...y",
-        "yybyyyybb.yy",
-        "yyyyy.bb.byy",
-        "yyyyyyybb.yy",
-        ".yy.yyyy.by.",
+        ".bbbbbbbbbbb",
+        "bbbbb..bbbbb",
+        "bbb......bbb",
+        "bb........bb",
+        "gg.g....g.yg",
+        "ggyyy..gyyyy",
+        ".gyyyygyyyy.",
+        "..gy.gg.yy..",
+        "...gyggyg...",
         ".....yy.....",
         "............",
-        "............"
+        ".y.........."
       ],
       "solution": [
         [
-          3,
+          6,
+          0,
+          1
+        ],
+        [
+          6,
+          0,
+          4
+        ],
+        [
           4,
+          10,
           4
         ],
         [
-          7,
-          9,
+          5,
+          2,
           4
         ],
         [
-          3,
-          7,
+          4,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          5,
           2
         ],
         [
-          4,
-          11,
-          4
+          0,
+          0,
+          2
         ],
         [
-          3,
+          7,
           4,
           1
         ],
         [
-          8,
-          0,
-          4
-        ],
-        [
-          0,
-          2,
-          4
-        ],
-        [
-          3,
-          8,
-          4
-        ],
-        [
-          0,
-          11,
-          4
-        ],
-        [
-          0,
-          0,
-          4
-        ],
-        [
-          2,
-          9,
-          2
-        ],
-        [
-          3,
-          1,
-          4
+          7,
+          7,
+          1
         ]
       ],
       "reserve": 2
@@ -9962,56 +10013,106 @@
       },
       "album": 9,
       "target": [
-        ".p..p..",
-        "..p..p.",
-        "bbbbb..",
-        "bbbbbbb",
-        "bbbbb.b",
-        "bbbbbbb",
-        ".bbb..."
+        "yyyyyyyyyyyy",
+        "yyyy.yy.yyyy",
+        "yyy.yy.yyyyy",
+        "yyyy.yy.yyyy",
+        "yy........yy",
+        "yyrrrrrrrryy",
+        "yyrr.rr.rrry",
+        "yyrrrrrrrryr",
+        "yyyrrrrrryry",
+        "yyyyrrrryyyy",
+        "ybbbbbbbbbby",
+        "yyyyyyyyyyyy"
       ],
       "start": [
-        ".b..r..",
-        "..r..r.",
-        "bbbbb..",
-        "b..b.bb",
-        "b...b.b",
-        "b...bbb",
-        ".b.b..."
+        "..y.y.yy.yyy",
+        "...y.yy.yy..",
+        "..y.yy.yy...",
+        "y.yy.yy.yy..",
+        ".y........yy",
+        "yyrrrrrrrry.",
+        "..rr.rr.rrr.",
+        "..r.r.rr.r.r",
+        "...r...rr.r.",
+        "...yr.rr..y.",
+        ".bbbbbbbbbb.",
+        "y..........."
       ],
       "solution": [
         [
           0,
-          1,
-          1
+          0,
+          2
         ],
         [
           0,
-          4,
-          4
+          3,
+          2
         ],
         [
-          1,
-          2,
-          4
-        ],
-        [
-          1,
+          0,
           5,
-          4
+          2
         ],
         [
-          3,
+          0,
+          8,
+          2
+        ],
+        [
           1,
-          4
+          10,
+          2
         ],
         [
-          3,
           4,
-          4
+          0,
+          2
+        ],
+        [
+          5,
+          11,
+          2
+        ],
+        [
+          6,
+          0,
+          2
+        ],
+        [
+          7,
+          3,
+          1
+        ],
+        [
+          7,
+          5,
+          1
+        ],
+        [
+          7,
+          8,
+          1
+        ],
+        [
+          7,
+          10,
+          2
+        ],
+        [
+          8,
+          9,
+          2
+        ],
+        [
+          8,
+          11,
+          2
         ]
       ],
-      "reserve": 3
+      "reserve": 2
     },
     {
       "id": "cookie",
