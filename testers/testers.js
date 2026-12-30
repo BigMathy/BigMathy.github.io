@@ -7,6 +7,8 @@ window.TESTERS=[
   {name:'jonathannaptingleung',p:'instagram',en:'Tester from Instagram',de:'Tester von Instagram'},
   {name:'Tara 🍉',p:'tiktok',en:'First tester from TikTok',de:'Erste Testerin von TikTok'},
   {name:'Samira 🍉',p:'tiktok',en:'Tester from TikTok',de:'Testerin von TikTok'},
-  {name:'thewind1234ee',p:'instagram',en:'Tester from Instagram',de:'Tester von Instagram'}
+  {name:'thewind1234ee',p:'instagram',en:'Tester from Instagram',de:'Tester von Instagram'},
+  {name:'silazvandenbussche',p:'instagram',en:'Tester from Instagram',de:'Tester von Instagram'},
+  {name:'azada56871',p:'instagram',en:'Tester from Instagram',de:'Tester von Instagram'}
 ];
 window.TESTER_GOAL=12;
