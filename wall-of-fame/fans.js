@@ -1,6 +1,7 @@
 // Neue Fans einfach oben in diese Liste schreiben (neueste zuerst).
 // p: youtube | tiktok | instagram   en/de: wofür sie an der Wand sind
 window.FANS=[
+  {name:'thewind1234ee',p:'instagram',en:'Android tester',de:'Android-Tester'},
   {name:'Samira 🍉',p:'tiktok',en:'Android tester',de:'Android-Testerin'},
   {name:'Tara 🍉',p:'tiktok',en:'Android tester (and counted along: FOUR)',de:'Android-Testerin (und hat mitgezählt: FOUR)'},
   {name:'Spinneendoctor',p:'youtube',en:'First Android tester (and the cat collab idea)',de:'Erster Android-Tester (und die Idee mit dem Katzen-Collab)'},
