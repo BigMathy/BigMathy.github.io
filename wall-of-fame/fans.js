@@ -1,8 +1,10 @@
 // Neue Fans einfach oben in diese Liste schreiben (neueste zuerst).
 // p: youtube | tiktok | instagram   en/de: wofür sie an der Wand sind
 window.FANS=[
-  {name:'Spinneendoctor',p:'youtube',en:'Said: try a collab with your viral cat',de:'Hat gesagt: mach ein Collab mit deiner viralen Katze'},
-  {name:'Daniely',p:'youtube',en:'Said: you will be viral soon',de:'Hat gesagt: du wirst bald viral'},
+  {name:'Spinneendoctor',p:'youtube',en:'First Android tester (and the cat collab idea)',de:'Erster Android-Tester (und die Idee mit dem Katzen-Collab)'},
+  {name:'Daniely',p:'youtube',en:'Android tester, said: you will be viral soon',de:'Android-Tester, hat gesagt: du wirst bald viral'},
+  {name:'zahru_majestic_',p:'instagram',en:'Android tester: please pick me',de:'Android-Tester: bitte nimm mich'},
+  {name:'jonathannaptingleung',p:'instagram',en:'Android tester',de:'Android-Tester'},
   {name:'Adriane',p:'youtube',en:'Counted along: 4',de:'Hat mitgezählt: 4'},
   {name:'ichmale3',p:'tiktok',en:'Said hallo on TikTok',de:'Hat auf TikTok Hallo gesagt'},
   {name:'Tara 🍉',p:'tiktok',en:'Counted along: FOUR',de:'Hat mitgezählt: FOUR'},
