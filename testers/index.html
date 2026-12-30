@@ -45,10 +45,14 @@ header.wrap{text-align:center;padding:52px 22px 24px}
 .meter .slot.on{background:var(--g);border:0;box-shadow:inset 0 -4px 0 rgba(0,0,0,.14)}
 .meter p{margin:12px 0 0;font-weight:900;font-size:17px}
 .meter p small{display:block;color:var(--sub);font-weight:700;font-size:15px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px;margin-top:38px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:30px 18px;margin-top:50px}
 .card{position:relative;background:#fff;border-radius:22px;padding:22px 18px 18px;text-align:center;box-shadow:0 2px 12px rgba(44,38,61,.07);
   animation:in .6s cubic-bezier(.3,1.4,.5,1) both;animation-delay:calc(var(--i)*80ms)}
 @keyframes in{from{opacity:0;transform:translateY(18px) scale(.96)}}
+.card.king{background:linear-gradient(180deg,#fff7d6,#fff 60%);box-shadow:0 0 0 3px var(--y),0 10px 26px rgba(255,201,56,.35)}
+.crown{position:absolute;left:50%;top:-30px;width:64px;margin-left:-32px;filter:drop-shadow(0 4px 4px rgba(150,100,0,.3));animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-4px) rotate(-3deg)}}
+.badge{display:inline-block;margin:2px 0 0;font-size:12px;font-weight:900;color:#8a5a00;background:var(--y);border-radius:99px;padding:1px 10px}
 .no{position:absolute;top:12px;left:14px;font-weight:900;font-size:14px;color:var(--gd);background:#e3f6ea;border-radius:99px;padding:2px 10px}
 .phone{width:70px;height:116px;margin:4px auto 12px;border-radius:14px;background:#2c263d;padding:6px;box-shadow:0 6px 14px rgba(44,38,61,.18)}
 .phone .scr{width:100%;height:100%;border-radius:9px;background:#f4f1f8;display:grid;grid-template-columns:repeat(5,1fr);gap:2px;padding:6px;align-content:center}
@@ -64,7 +68,7 @@ header.wrap{text-align:center;padding:52px 22px 24px}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
 footer{text-align:center;color:var(--sub);font-size:14px;padding:40px 0 50px}
 footer a{color:var(--sub)}
-@media (prefers-reduced-motion:reduce){.card{animation:none}}
+@media (prefers-reduced-motion:reduce){.card,.crown{animation:none}}
 @media (max-width:560px){nav .btn.light{display:none}.grid{grid-template-columns:1fr 1fr;gap:12px}.phone{width:54px;height:90px}.name{font-size:16px}.what{font-size:13px}.meter .row{gap:4px}.brand{font-size:0;gap:0}}
 </style>
 </head>
@@ -112,7 +116,7 @@ function render(){const de=document.documentElement.lang==='de';const n=TESTERS.
   document.getElementById('row').innerHTML=Array.from({length:G},(_,i)=>`<div class="slot${i<n?' on':''}"></div>`).join('');
   const left=Math.max(0,G-n);
   document.getElementById('mtxt').innerHTML=de?`${n} von ${G} Testern<small>${left?`Noch ${left} ${left===1?'Platz':'Plätze'} frei`:'Alle Plätze voll, danke!'}</small>`:`${n} of ${G} testers<small>${left?`${left} ${left===1?'spot':'spots'} left`:'All spots filled, thank you!'}</small>`;
-  const cards=TESTERS.map((t,i)=>{const pl=PL[t.p]||['',''];return `<div class="card" style="--i:${i}"><span class="no">#${i+1}</span><div class="phone" aria-hidden="true"><div class="scr">${pic(t.name)}</div></div><div class="name">${esc(t.name)}</div><span class="plat" style="background:${pl[1]}">${pl[0]}</span><div class="what">${esc(de?t.de:t.en)}</div></div>`;});
+  const cards=TESTERS.map((t,i)=>{const pl=PL[t.p]||['',''];return `<div class="card${t.crown?' king':''}" style="--i:${i}">${t.crown?'<svg class="crown" viewBox="0 0 64 44" aria-hidden="true"><path d="M6 14l13 12 13-22 13 22 13-12-5 26H11z" fill="#ffc938" stroke="#2c263d" stroke-width="3" stroke-linejoin="round"/><circle cx="6" cy="13" r="4" fill="#ff5e66" stroke="#2c263d" stroke-width="2.5"/><circle cx="32" cy="5" r="4" fill="#4587ff" stroke="#2c263d" stroke-width="2.5"/><circle cx="58" cy="13" r="4" fill="#38c787" stroke="#2c263d" stroke-width="2.5"/><rect x="11" y="34" width="42" height="6" rx="2" fill="#ff943d" stroke="#2c263d" stroke-width="2.5"/></svg>':''}<span class="no">#${i+1}</span><div class="phone" aria-hidden="true"><div class="scr">${pic(t.name)}</div></div><div class="name">${esc(t.name)}</div>${t.crown?`<span class="badge">${de?'Bester Tester':'Best tester'}</span><br>`:''}<span class="plat" style="background:${pl[1]}">${pl[0]}</span><div class="what">${esc(de?t.de:t.en)}</div></div>`;});
   if(left)cards.push(`<a class="card empty" style="--i:${n}" href="../android/">#${n+1}<span>${de?'Dein Platz. Hier eintragen':'Your spot. Join here'}</span></a>`);
   document.getElementById('grid').innerHTML=cards.join('');}
 (function(){let l=null;try{l=localStorage.getItem('cd-lang')}catch(e){}
