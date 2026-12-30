@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wall of Testers – Color Drops for Android</title>
+<meta name="description" content="The people testing Color Drops on Android before it launches on Google Play. 12 testers needed.">
+<meta name="theme-color" content="#eaf7ef">
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="canonical" href="https://colordrops.app/testers/">
+<meta property="og:title" content="Color Drops – Wall of Testers">
+<meta property="og:description" content="These people are testing Color Drops on Android. One spot could be yours.">
+<meta property="og:image" content="https://colordrops.app/img/og.jpg">
+<style>
+@font-face{font-family:Nunito;font-weight:700;font-display:swap;src:url(../fonts/nunito-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:900;font-display:swap;src:url(../fonts/nunito-latin-900-normal.woff2) format("woff2")}
+:root{--ink:#2c263d;--sub:#6e6884;--r:#ff5e66;--y:#ffc938;--b:#4587ff;--p:#a169f5;--g:#38c787;--gd:#1f9e62}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:18px/1.55 Nunito,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-weight:700;
+  background:linear-gradient(165deg,#e6f6ec 0%,#f7f7f2 50%,#eef1ff 100%);min-height:100vh;-webkit-font-smoothing:antialiased}
+html:not([lang=de]) [data-de]{display:none!important}
+html[lang=de] [data-en]{display:none!important}
+.wrap{max-width:1000px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(247,247,242,.78);border-bottom:1px solid rgba(44,38,61,.06)}
+nav .wrap{display:flex;align-items:center;gap:14px;height:66px}
+.brand{white-space:nowrap;display:flex;align-items:center;gap:10px;font-weight:900;font-size:21px;color:var(--ink);text-decoration:none}
+.brand img{width:38px;height:38px;border-radius:10px}
+.sp{flex:1}
+.lang{display:flex;background:#fff;border-radius:99px;padding:4px;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.lang button{border:0;background:none;font:inherit;font-weight:900;font-size:14px;color:var(--sub);padding:5px 11px;border-radius:99px;cursor:pointer}
+.lang button.on{background:var(--ink);color:#fff}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;text-decoration:none;font-weight:900;border-radius:99px;padding:15px 28px;font-size:18px}
+.btn.green{background:var(--gd)}
+.btn.light{background:#fff;color:var(--ink)}
+.btn.sm{padding:9px 18px;font-size:15px}
+.btn:focus-visible,.lang button:focus-visible{outline:3px solid var(--b);outline-offset:3px}
+header.wrap{text-align:center;padding:52px 22px 24px}
+.title{font-weight:900;font-size:clamp(42px,8vw,80px);line-height:1;letter-spacing:-.02em}
+.lead{color:var(--sub);font-size:19px;max-width:580px;margin:16px auto 0}
+/* launch meter: 12 slots */
+.meter{max-width:640px;margin:28px auto 0;background:#fff;border-radius:26px;padding:20px 22px;box-shadow:0 2px 14px rgba(31,158,98,.12)}
+.meter .row{display:grid;grid-template-columns:repeat(12,1fr);gap:7px}
+.meter .slot{aspect-ratio:1;border-radius:9px;background:#eef0ea;border:2px dashed #cfd6cc}
+.meter .slot.on{background:var(--g);border:0;box-shadow:inset 0 -4px 0 rgba(0,0,0,.14)}
+.meter p{margin:12px 0 0;font-weight:900;font-size:17px}
+.meter p small{display:block;color:var(--sub);font-weight:700;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px;margin-top:38px}
+.card{position:relative;background:#fff;border-radius:22px;padding:22px 18px 18px;text-align:center;box-shadow:0 2px 12px rgba(44,38,61,.07);
+  animation:in .6s cubic-bezier(.3,1.4,.5,1) both;animation-delay:calc(var(--i)*80ms)}
+@keyframes in{from{opacity:0;transform:translateY(18px) scale(.96)}}
+.no{position:absolute;top:12px;left:14px;font-weight:900;font-size:14px;color:var(--gd);background:#e3f6ea;border-radius:99px;padding:2px 10px}
+.phone{width:70px;height:116px;margin:4px auto 12px;border-radius:14px;background:#2c263d;padding:6px;box-shadow:0 6px 14px rgba(44,38,61,.18)}
+.phone .scr{width:100%;height:100%;border-radius:9px;background:#f4f1f8;display:grid;grid-template-columns:repeat(5,1fr);gap:2px;padding:6px;align-content:center}
+.phone .scr i{aspect-ratio:1;border-radius:2px}
+.name{font-weight:900;font-size:20px;line-height:1.15;overflow-wrap:break-word}
+.plat{display:inline-block;margin:6px 0 8px;font-size:13px;font-weight:900;color:#fff;border-radius:99px;padding:2px 10px}
+.what{color:var(--sub);font-size:15px;line-height:1.35}
+.card.empty{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;border:3px dashed #bfe7cf;background:rgba(255,255,255,.55);box-shadow:none;color:var(--gd);font-weight:900;min-height:250px;text-decoration:none}
+.card.empty span{font-size:15px;color:var(--sub);font-weight:700}
+.how{padding:56px 0 20px;text-align:center}
+.how h2{font-weight:900;font-size:clamp(28px,4.2vw,40px);margin:0}
+.how p{color:var(--sub);max-width:520px;margin:12px auto 24px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+footer{text-align:center;color:var(--sub);font-size:14px;padding:40px 0 50px}
+footer a{color:var(--sub)}
+@media (prefers-reduced-motion:reduce){.card{animation:none}}
+@media (max-width:560px){nav .btn.light{display:none}.grid{grid-template-columns:1fr 1fr;gap:12px}.phone{width:54px;height:90px}.name{font-size:16px}.what{font-size:13px}.meter .row{gap:4px}.brand{font-size:0;gap:0}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../img/icon.png" alt="">Color Drops</a>
+    <div class="sp"></div>
+    <div class="lang" role="group" aria-label="Language"><button type="button" data-l="en">EN</button><button type="button" data-l="de">DE</button></div>
+    <a class="btn sm light" href="../wall-of-fame/">Wall of Fame</a>
+    <a class="btn sm green" href="../android/"><span data-en>Become a tester</span><span data-de>Tester werden</span></a>
+  </div>
+</nav>
+<header class="wrap">
+  <div class="title" aria-label="Wall of Testers"><span style="color:var(--gd)">Wall</span> <span style="color:var(--b)">of</span> <span style="color:var(--r)">Testers</span></div>
+  <p class="lead">
+    <span data-en>These people are testing Color Drops on Android before anyone else. Google needs 12 testers before the game can launch on Google Play for everyone.</span>
+    <span data-de>Diese Leute testen Color Drops auf Android vor allen anderen. Google braucht 12 Tester, bevor das Spiel für alle auf Google Play erscheinen kann.</span>
+  </p>
+  <div class="meter"><div class="row" id="row"></div><p id="mtxt"></p></div>
+</header>
+<main class="wrap">
+  <div class="grid" id="grid"></div>
+  <section class="how">
+    <h2><span data-en>Take one of the free spots</span><span data-de>Hol dir einen der freien Plätze</span></h2>
+    <p><span data-en>Join the tester group, accept the invite and install the game. Then open it now and then for 14 days. Takes about a minute.</span><span data-de>Tritt der Tester-Gruppe bei, nimm die Einladung an und installier das Spiel. Dann öffne es 14 Tage lang ab und zu. Dauert etwa eine Minute.</span></p>
+    <div class="ctas">
+      <a class="btn green" href="../android/"><span data-en>Become a tester</span><span data-de>Tester werden</span></a>
+      <a class="btn light" href="../app/?from=testers"><span data-en>On iPhone? Get it free</span><span data-de>iPhone? Gratis laden</span></a>
+    </div>
+  </section>
+</main>
+<footer><a href="../">Color Drops</a> &middot; <a href="../wall-of-fame/">Wall of Fame</a> &middot; <a href="../datenschutz.html"><span data-en>Privacy Policy</span><span data-de>Datenschutz</span></a></footer>
+<script src="testers.js"></script>
+<script>
+const PL={youtube:['YouTube','#ff3d3d'],tiktok:['TikTok','#2c263d'],instagram:['Instagram','#a169f5']};
+const PAL=['#ff5e66','#ffc938','#ff943d','#4587ff','#a169f5','#38c787','#8c614d'];
+function hash(s){let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
+function rng(seed){return()=>{seed=Math.imul(seed^seed>>>15,seed|1);seed^=seed+Math.imul(seed^seed>>>7,seed|61);return((seed^seed>>>14)>>>0)/4294967296}}
+// small pixel picture on each phone, generated from the name
+function pic(name){const r=rng(hash(name.toLowerCase()));const a=PAL[Math.floor(r()*7)];let b=PAL[Math.floor(r()*7)];if(b===a)b=PAL[(PAL.indexOf(a)+3)%7];
+  const c=[];for(let y=0;y<5;y++)for(let x=0;x<3;x++){const v=r();c[y*5+x]=c[y*5+4-x]=v<.45?a:v<.7?b:'#dcd7e3'}return c.map(k=>`<i style="background:${k}"></i>`).join('')}
+function esc(s){return s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function render(){const de=document.documentElement.lang==='de';const n=TESTERS.length,G=TESTER_GOAL;
+  document.getElementById('row').innerHTML=Array.from({length:G},(_,i)=>`<div class="slot${i<n?' on':''}"></div>`).join('');
+  const left=Math.max(0,G-n);
+  document.getElementById('mtxt').innerHTML=de?`${n} von ${G} Testern<small>${left?`Noch ${left} ${left===1?'Platz':'Plätze'} frei`:'Alle Plätze voll, danke!'}</small>`:`${n} of ${G} testers<small>${left?`${left} ${left===1?'spot':'spots'} left`:'All spots filled, thank you!'}</small>`;
+  const cards=TESTERS.map((t,i)=>{const pl=PL[t.p]||['',''];return `<div class="card" style="--i:${i}"><span class="no">#${i+1}</span><div class="phone" aria-hidden="true"><div class="scr">${pic(t.name)}</div></div><div class="name">${esc(t.name)}</div><span class="plat" style="background:${pl[1]}">${pl[0]}</span><div class="what">${esc(de?t.de:t.en)}</div></div>`;});
+  if(left)cards.push(`<a class="card empty" style="--i:${n}" href="../android/">#${n+1}<span>${de?'Dein Platz. Hier eintragen':'Your spot. Join here'}</span></a>`);
+  document.getElementById('grid').innerHTML=cards.join('');}
+(function(){let l=null;try{l=localStorage.getItem('cd-lang')}catch(e){}
+  if(!l)l=(navigator.language||'en').toLowerCase().startsWith('de')?'de':'en';
+  const set=x=>{document.documentElement.lang=x;document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===x));try{localStorage.setItem('cd-lang',x)}catch(e){}render();};
+  document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>set(b.dataset.l)));set(l);})();
+</script>
+</body>
+</html>
