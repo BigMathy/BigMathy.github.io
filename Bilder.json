@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "albums": [
     {
       "en": "First Pictures",
@@ -40,6 +40,10 @@
     {
       "en": "Cozy Home",
       "de": "Gemütliches Zuhause"
+    },
+    {
+      "en": "Color Town",
+      "de": "Farbenstadt"
     }
   ],
   "pictures": [
@@ -10976,6 +10980,741 @@
         ]
       ],
       "reserve": 1
+    },
+    {
+      "id": "paint-drop",
+      "name": {
+        "en": "Paint Drop",
+        "de": "Farbtropfen"
+      },
+      "album": 10,
+      "target": [
+        "yyyybyyyyy",
+        "yyyybbyyyy",
+        "yyybbbbyyy",
+        "yybbbbbbyy",
+        "ybbbbbbbby",
+        "ybbpbbbbby",
+        "ybbpbbbbby",
+        "yybbpbbbyy",
+        "yyybbbbyyy",
+        "yyyyyyyyyy"
+      ],
+      "start": [
+        "....byyy..",
+        "....bbyyyy",
+        "...bbbbyyy",
+        "..bbbbbbyy",
+        ".bbbbbbbby",
+        ".bbpbbbbby",
+        ".bbrbbbbby",
+        "..b.pbbbyy",
+        "..y..bbyy.",
+        ".yyyyyyyy."
+      ],
+      "solution": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          7,
+          3,
+          4
+        ],
+        [
+          0,
+          8,
+          2
+        ],
+        [
+          8,
+          9,
+          2
+        ],
+        [
+          6,
+          3,
+          4
+        ]
+      ],
+      "reserve": 2
+    },
+    {
+      "id": "paint-roller",
+      "name": {
+        "en": "Paint Roller",
+        "de": "Farbroller"
+      },
+      "album": 10,
+      "target": [
+        "yyyyyyyyyy",
+        "yrrrrrrryy",
+        "yrrrrrrrny",
+        "yyyyyyyyny",
+        "yyyyynnnny",
+        "yyyyynyyyy",
+        "yyyyynyyyy",
+        "yyyybbbyyy",
+        "yyyybbbyyy",
+        "yyyybbbyyy"
+      ],
+      "start": [
+        "..yyyyyyyy",
+        ".rrrr...yy",
+        ".rrrrr..py",
+        "...yyyyypy",
+        ".....ooopy",
+        "yyyyyo...y",
+        "yyyyyo....",
+        "yyyy..b...",
+        "yyyy.bb...",
+        "yyyy.bb..."
+      ],
+      "solution": [
+        [
+          1,
+          5,
+          1
+        ],
+        [
+          5,
+          6,
+          2
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          8,
+          2
+        ],
+        [
+          4,
+          5,
+          4
+        ],
+        [
+          7,
+          4,
+          4
+        ]
+      ],
+      "reserve": 2
+    },
+    {
+      "id": "balloon",
+      "name": {
+        "en": "Balloon",
+        "de": "Luftballon"
+      },
+      "album": 10,
+      "target": [
+        "bbbbbbbbbb",
+        "bbbrrrrbbb",
+        "bbrrrrrrbb",
+        "bbrryrrrbb",
+        "bbrrrrrrbb",
+        "bbbrrrrbbb",
+        "bbbbrrbbbb",
+        "bbbbbnbbbb",
+        "bbbbnbbbbb",
+        "bbbbbnbbbb"
+      ],
+      "start": [
+        ".bbbbbbbbb",
+        "..brrrrbbb",
+        "..rrrrrrbb",
+        "..rryrrrbb",
+        ".brrrrrrbb",
+        "bbbrrrrbb.",
+        "bbbbrr....",
+        "bbb..o....",
+        "bbb.p.....",
+        "bbb..p...."
+      ],
+      "solution": [
+        [
+          5,
+          9,
+          4
+        ],
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          7,
+          3,
+          4
+        ],
+        [
+          7,
+          5,
+          4
+        ],
+        [
+          8,
+          4,
+          2
+        ],
+        [
+          9,
+          5,
+          2
+        ]
+      ],
+      "reserve": 2
+    },
+    {
+      "id": "big-tree",
+      "name": {
+        "en": "Big Tree",
+        "de": "Großer Baum"
+      },
+      "album": 10,
+      "target": [
+        "yyyyyyyyyy",
+        "yyyggggyyy",
+        "yyggggggyy",
+        "yggggrgggy",
+        "yggrgggggy",
+        "yyggggggyy",
+        "yyyynnyyyy",
+        "yyyynnyyyy",
+        "yyyynnyyyy",
+        "gggggggggg"
+      ],
+      "start": [
+        "yyyyyy....",
+        "yyygggg...",
+        "yygggggg..",
+        "ygggg.ggg.",
+        "ygg.gyggg.",
+        "yygggybb..",
+        "yyyyoo....",
+        "yyyyoo....",
+        "yyyyoo....",
+        "gggbbbbbbb"
+      ],
+      "solution": [
+        [
+          0,
+          6,
+          2
+        ],
+        [
+          9,
+          3,
+          2
+        ],
+        [
+          5,
+          6,
+          2
+        ],
+        [
+          6,
+          4,
+          4
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          4,
+          5,
+          4
+        ],
+        [
+          3,
+          5,
+          1
+        ]
+      ],
+      "reserve": 2
+    },
+    {
+      "id": "red-house",
+      "name": {
+        "en": "Red House",
+        "de": "Rotes Haus"
+      },
+      "album": 10,
+      "target": [
+        "bbbbbbbbbb",
+        "bbbbrrbbbb",
+        "bbbrrrrbbb",
+        "bbrrrrrrbb",
+        "brrrrrrrrb",
+        "bbooooooob",
+        "bboyoooyob",
+        "bboooonoob",
+        "bboooonoob",
+        "gggggggggg"
+      ],
+      "start": [
+        "bbbbbbbbbb",
+        "bbbbrrbbbb",
+        "bbb.rrrbbb",
+        "bb..rrrrbb",
+        "b....rr..b",
+        "bbooooooob",
+        "bbo.ooo.ob",
+        "bboooopoob",
+        "bboooopoob",
+        "yyyyyybbby"
+      ],
+      "solution": [
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          9,
+          0,
+          4
+        ],
+        [
+          9,
+          6,
+          2
+        ],
+        [
+          4,
+          7,
+          1
+        ],
+        [
+          7,
+          6,
+          2
+        ],
+        [
+          6,
+          3,
+          2
+        ],
+        [
+          9,
+          9,
+          4
+        ],
+        [
+          6,
+          7,
+          2
+        ]
+      ],
+      "reserve": 2
+    },
+    {
+      "id": "fireworks",
+      "name": {
+        "en": "Fireworks",
+        "de": "Feuerwerk"
+      },
+      "album": 10,
+      "target": [
+        "bbbbbbbbbb",
+        "bbybbbybbb",
+        "bbbyyybbbb",
+        "byyyryyybb",
+        "bbbyyybbbb",
+        "bbybbbybbb",
+        "bbbbbbbbpb",
+        "bbbbbbbppp",
+        "bbrbbbbbpb",
+        "bbrbbbbbbb"
+      ],
+      "start": [
+        "bbbbbbbbbb",
+        "bb.bbb.bbb",
+        "bbb...bbbb",
+        "b...r...bb",
+        "bbb...bbbb",
+        "bb.bbb.bbb",
+        "bbbbbbbbpb",
+        "bbbb..brrr",
+        "bb.b..bbrb",
+        "bbrbb.bbbb"
+      ],
+      "solution": [
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          7,
+          4,
+          4
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          7,
+          7,
+          4
+        ],
+        [
+          1,
+          6,
+          2
+        ],
+        [
+          8,
+          2,
+          1
+        ],
+        [
+          5,
+          2,
+          2
+        ],
+        [
+          5,
+          6,
+          2
+        ]
+      ],
+      "reserve": 2
+    },
+    {
+      "id": "bombo",
+      "name": {
+        "en": "Bombo",
+        "de": "Bombo"
+      },
+      "album": 10,
+      "target": [
+        "bbbbbbbbbb",
+        "boobbbboob",
+        "boooooooob",
+        "boooooooob",
+        "boggoooggb",
+        "boooooooob",
+        "booooroooo",
+        "bbonnnnobb",
+        "bbboooobbb",
+        "bbbbbbbbbb"
+      ],
+      "start": [
+        "bbbbbbbbbb",
+        "brrbbbbrrb",
+        "brrrrrrrrb",
+        "brrrrrrrrb",
+        "bryyrrryyb",
+        "brrrrrrrrb",
+        "brrrr.rrrr",
+        "bbrgggpr..",
+        "bbbyyrr...",
+        "bbbbbb...."
+      ],
+      "solution": [
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          7,
+          8,
+          4
+        ],
+        [
+          7,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          4
+        ],
+        [
+          8,
+          3,
+          1
+        ],
+        [
+          4,
+          7,
+          4
+        ],
+        [
+          8,
+          5,
+          2
+        ],
+        [
+          6,
+          5,
+          1
+        ],
+        [
+          7,
+          6,
+          2
+        ]
+      ],
+      "reserve": 2
+    },
+    {
+      "id": "rainbow-arc",
+      "name": {
+        "en": "Rainbow Arc",
+        "de": "Regenbogenbrücke"
+      },
+      "album": 10,
+      "target": [
+        "bbbbbbbbbb",
+        "bbbrrrrbbb",
+        "bbrroorrbb",
+        "brooyyoorb",
+        "rooyggyoor",
+        "roygbbgyor",
+        "roygbbgyor",
+        "ggygbbgygg",
+        "ggggbbgggg",
+        "gggggggggg"
+      ],
+      "start": [
+        "bbbbbbbbbb",
+        "bbbrrrrbbb",
+        "bbrroorrbb",
+        "bryy..yyrb",
+        "ryy.gg.yor",
+        "ry.g..g.or",
+        ".y.g..g.or",
+        "gg.g..g.gg",
+        "gggg..gggg",
+        "gggggggggg"
+      ],
+      "solution": [
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          5,
+          4,
+          4
+        ],
+        [
+          3,
+          6,
+          1
+        ],
+        [
+          5,
+          2,
+          2
+        ],
+        [
+          5,
+          7,
+          2
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          6,
+          0,
+          1
+        ],
+        [
+          4,
+          6,
+          2
+        ]
+      ],
+      "reserve": 2
+    },
+    {
+      "id": "paint-can",
+      "name": {
+        "en": "Paint Can",
+        "de": "Farbeimer"
+      },
+      "album": 10,
+      "target": [
+        "bbbbbbbbbb",
+        "bbbnnnnbbb",
+        "bbnbbbbnbb",
+        "bnnnnnnnnb",
+        "bnrrrrrrnb",
+        "bnrrrrrrnb",
+        "bnryyyyrnb",
+        "bnrrrrrrnb",
+        "bbnnnnnnbb",
+        "gggggggggg"
+      ],
+      "start": [
+        "bbbbb.....",
+        "bbbpppg...",
+        "bbgbb..p.b",
+        "bgggpppppb",
+        "bgrrr...pb",
+        "bgrrrr..pb",
+        "bgryyyy.pb",
+        "bg......pb",
+        "bbppppppbb",
+        "yyyyyyyyyy"
+      ],
+      "solution": [
+        [
+          4,
+          5,
+          1
+        ],
+        [
+          2,
+          7,
+          2
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          8,
+          2,
+          2
+        ],
+        [
+          9,
+          0,
+          4
+        ],
+        [
+          0,
+          5,
+          4
+        ],
+        [
+          1,
+          3,
+          2
+        ],
+        [
+          2,
+          5,
+          4
+        ],
+        [
+          1,
+          6,
+          1
+        ]
+      ],
+      "reserve": 2
+    },
+    {
+      "id": "clock-tower",
+      "name": {
+        "en": "Clock Tower",
+        "de": "Uhrturm"
+      },
+      "album": 10,
+      "target": [
+        "bbbbrrbbbb",
+        "bbbrrrrbbb",
+        "bbbnnnnbbb",
+        "bbnyyyynbb",
+        "bbnyrryynb",
+        "bbnyyryynb",
+        "bbnyyyynbb",
+        "bbnnnnnnbb",
+        "bbnnrrnnbb",
+        "gggnrrnggg"
+      ],
+      "start": [
+        "bb..rrbbbb",
+        "bbbrrrr...",
+        "bbbgggg...",
+        "bbpyyyyp..",
+        "bbpyrryyo.",
+        "bbpyyryygb",
+        "bbpyyyypbb",
+        "bbppppppbb",
+        "bbpp..ppbb",
+        "ggbp..pyyy"
+      ],
+      "solution": [
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          1,
+          7,
+          4
+        ],
+        [
+          9,
+          7,
+          4
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          8,
+          4,
+          1
+        ],
+        [
+          3,
+          7,
+          2
+        ],
+        [
+          4,
+          8,
+          4
+        ],
+        [
+          5,
+          8,
+          1
+        ],
+        [
+          9,
+          2,
+          2
+        ]
+      ],
+      "reserve": 2
     }
   ],
   "albumWeeks": [
@@ -10988,6 +11727,7 @@
     0,
     1,
     2,
+    0,
     0
   ],
   "albumDates": [
@@ -11000,6 +11740,7 @@
     "",
     "",
     "",
-    "2026-12-19"
+    "2026-12-19",
+    "2027-01-01"
   ]
 }
